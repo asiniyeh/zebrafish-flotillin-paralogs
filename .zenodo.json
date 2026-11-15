@@ -1,0 +1,20 @@
+{
+  "title": "Analysis code: zebrafish flotillin paralogs, evolution and expression",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Abu Siniyeh, Ahmad",
+      "affiliation": "Abdullah Al-Salem University, Kuwait",
+      "orcid": "0000-0002-1175-5017"
+    }
+  ],
+  "keywords": [
+    "flotillin",
+    "reggie",
+    "zebrafish",
+    "gene duplication",
+    "optic nerve regeneration"
+  ],
+  "description": "Scripts reproducing the gene-family, phylogenetic, relative-rate and expression analyses (adult tissues, Daniocell single-cell atlas, optic nerve crush RGC RNA-seq) of the four zebrafish flotillin paralogs."
+}

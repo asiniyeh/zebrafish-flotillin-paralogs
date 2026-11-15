@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article."
+title: "Analysis code: zebrafish flotillin paralogs, evolution and expression"
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - family-names: "Abu Siniyeh"
+    given-names: "Ahmad"
+    orcid: "https://orcid.org/0000-0002-1175-5017"
+    affiliation: "College of Medicine and Health Sciences, Abdullah Al-Salem University, Kuwait"
+keywords: [flotillin, reggie, zebrafish, gene duplication, optic nerve regeneration]
