@@ -23,3 +23,21 @@ curl -s $G/GSE223nnn/GSE223922/suppl/GSE223922_Sur2023_counts.mtx.gz | zcat | \
   awk 'NR<=3 && /^%/ {print; next} !h {print; h=1; next} $1>=8424 && $1<=8427' > data/expr/daniocell/flot_counts.mtx
 printf "flot1a\tENSDARG00000001710\t561345\nflot1b\tENSDARG00000037998\t245697\nflot2a\tENSDARG00000004830\t245698\nflot2b\tENSDARG00000069774\t393612\n" > data/expr/flot_ids.tsv
 echo done
+# ---- added in revision ----
+# five more ray-finned fishes (outgroups and early-branching teleosts)
+for x in "Polypterus_senegalus GCF_016835505.1_ASM1683550v1" "Erpetoichthys_calabaricus GCF_900747795.2_fErpCal1.3" \
+         "Acipenser_ruthenus GCF_902713425.1_fAciRut3.2_maternal_haplotype" "Scleropages_formosus GCF_900964775.1_fSclFor1.1" \
+         "Anguilla_anguilla GCF_013347855.1_fAngAng1.pri"; do
+  set -- $x; for ext in protein.faa.gz genomic.gff.gz; do curl -s -o data/ref/$1.$ext $N/genomes/refseq/vertebrate_other/$1/latest_assembly_versions/$2/$2_$ext; done
+done
+# CDS for codon models; zebrafish transcripts for paralog distinctness
+mkdir -p data/cds
+cds(){ a=$2; curl -s -o data/cds/$1.cds.fna.gz "$N/genomes/all/${a:0:3}/${a:4:3}/${a:7:3}/${a:10:3}/$a/${a}_cds_from_genomic.fna.gz"; }
+while read s a; do case $s in Danio_rerio|Oryzias_latipes|Gasterosteus_aculeatus|Takifugu_rubripes|Oreochromis_niloticus|Astatotilapia_calliptera|Pelmatolapia_mariae|Lepisosteus_oculatus) cds $s $a;; esac; done < data/ref/assemblies.tsv
+cds Polypterus_senegalus GCF_016835505.1_ASM1683550v1; cds Scleropages_formosus GCF_900964775.1_fSclFor1.1; cds Anguilla_anguilla GCF_013347855.1_fAngAng1.pri
+a=$(awk '$1=="Danio_rerio"{print $2}' data/ref/assemblies.tsv); curl -s -o data/ref/Danio_rerio.rna.fna.gz "$N/genomes/all/${a:0:3}/${a:4:3}/${a:7:3}/${a:10:3}/$a/${a}_rna.fna.gz"
+# per-sample STAR counts and series matrix for GSE289140 (RNA-extraction batch)
+mkdir -p data/expr/onc/raw
+curl -s -o data/expr/onc/raw/GSE289140_RAW.tar $G/GSE289nnn/GSE289140/suppl/GSE289140_RAW.tar && tar -xf data/expr/onc/raw/GSE289140_RAW.tar -C data/expr/onc/raw
+curl -s -o data/expr/onc/series_matrix.txt.gz $G/GSE289nnn/GSE289140/matrix/GSE289140_series_matrix.txt.gz
+echo "revision downloads done"

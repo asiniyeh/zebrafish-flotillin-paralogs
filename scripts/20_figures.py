@@ -24,11 +24,12 @@ def save(fig, name):
 # ---------- Figure 1: phylogeny + exon structure ----------
 SP = {'Dmel': 'D. melanogaster', 'Bflo': 'B. floridae', 'Hsap': 'H. sapiens', 'Mmus': 'M. musculus', 'Ggal': 'G. gallus',
       'Xtro': 'X. tropicalis', 'Lcha': 'L. chalumnae', 'Locu': 'L. oculatus (gar)', 'Drer': 'D. rerio', 'Olat': 'O. latipes',
-      'Gacu': 'G. aculeatus', 'Trub': 'T. rubripes', 'Onil': 'O. niloticus', 'Acal': 'A. calliptera', 'Pmar': 'P. mariae'}
-ORTH = {'flot1a': ['Drer_flot1a', 'Onil_flot1a', 'Acal_flot1a', 'Pmar_flot1a', 'Olat_flot1a', 'Gacu_LOC120826874', 'Trub_LOC100049641'],
-        'flot1b': ['Drer_flot1b', 'Onil_flot1b', 'Acal_flot1b', 'Pmar_flot1b', 'Olat_flot1b', 'Gacu_flot1b', 'Trub_flot1b'],
-        'flot2a': ['Drer_flot2a', 'Onil_LOC100700865', 'Acal_LOC113030224', 'Pmar_LOC134637856', 'Olat_LOC101169802', 'Gacu_LOC120822621', 'Trub_LOC100049642'],
-        'flot2b': ['Drer_flot2b', 'Onil_LOC100710678', 'Acal_LOC113036415', 'Pmar_LOC134640936', 'Olat_LOC101164911', 'Gacu_LOC120816123', 'Trub_LOC100049643']}
+      'Gacu': 'G. aculeatus', 'Trub': 'T. rubripes', 'Onil': 'O. niloticus', 'Acal': 'A. calliptera', 'Pmar': 'P. mariae',
+      'Sfor': 'S. formosus (arowana)', 'Aang': 'A. anguilla (eel)', 'Psen': 'P. senegalus (bichir)', 'Ecal': 'E. calabaricus (reedfish)', 'Arut': 'A. ruthenus (sterlet)'}
+ORTH = {'flot1a': ['Drer_flot1a', 'Onil_flot1a', 'Acal_flot1a', 'Pmar_flot1a', 'Olat_flot1a', 'Gacu_LOC120826874', 'Trub_LOC100049641', 'Sfor_LOC108926584', 'Aang_flot1a'],
+        'flot1b': ['Drer_flot1b', 'Onil_flot1b', 'Acal_flot1b', 'Pmar_flot1b', 'Olat_flot1b', 'Gacu_flot1b', 'Trub_flot1b', 'Sfor_flot1b', 'Aang_flot1b'],
+        'flot2a': ['Drer_flot2a', 'Onil_LOC100700865', 'Acal_LOC113030224', 'Pmar_LOC134637856', 'Olat_LOC101169802', 'Gacu_LOC120822621', 'Trub_LOC100049642', 'Sfor_LOC108936250', 'Aang_LOC118234910'],
+        'flot2b': ['Drer_flot2b', 'Onil_LOC100710678', 'Acal_LOC113036415', 'Pmar_LOC134640936', 'Olat_LOC101164911', 'Gacu_LOC120816123', 'Trub_LOC100049643', 'Sfor_LOC108938262', 'Aang_LOC118209272']}
 def tip_group(n):
     for g, ps in ORTH.items():
         if any(n.startswith(p + '_') for p in ps): return g
@@ -38,30 +39,43 @@ def tip_label(n):
     gene = re.sub(r'_(XP|NP)_\d+_\d+$', '', rest)
     grp = tip_group(n)
     return f'{SP[ab]}  {grp if grp else gene}'
-t = Phylo.read(f'{O}/phylo/flot_ml.treefile', 'newick')
+t = Phylo.read(f'{O}/phylo2/ext_ml.treefile', 'newick')
 t.root_with_outgroup([c for c in t.get_terminals() if c.name.startswith('Dmel')])
 t.ladderize()
+key = set()
+for g, ps in ORTH.items():
+    key.add(id(t.common_ancestor([c for c in t.get_terminals() if tip_group(c.name) == g])))
+for f in (('flot1a', 'flot1b'), ('flot2a', 'flot2b')):
+    key.add(id(t.common_ancestor([c for c in t.get_terminals() if tip_group(c.name) in f])))
 for c in t.get_nonterminals():
     if c.name and '/' in c.name:
         a, b = c.name.split('/')
         c.name = None; c.confidence = None
-        c.comment = f'{float(a):.0f}/{float(b):.0f}' if (float(b) >= 70 and len(c.get_terminals()) >= 6) else None
-fig = plt.figure(figsize=(7.2, 7.4))
-ax = fig.add_axes([0.02, 0.30, 0.96, 0.68])
+        c.comment = f'{float(a):.0f}/{float(b):.0f}' if (id(c) in key or len(c.get_terminals()) >= 20) else None
+fig = plt.figure(figsize=(7.2, 9.0))
+ax = fig.add_axes([0.02, 0.25, 0.96, 0.73])
 labs = {c.name: tip_label(c.name) for c in t.get_terminals()}
 def lc(c):
     return COL.get(tip_group(c.name), INK) if c.is_terminal() else INK
-Phylo.draw(t, axes=ax, do_show=False, label_func=lambda c: labs.get(c.name, ''), label_colors=lambda s: INK,
-           branch_labels=lambda c: c.comment if c.comment and not c.is_terminal() else None)
+Phylo.draw(t, axes=ax, do_show=False, label_func=lambda c: labs.get(c.name, ''), label_colors=lambda s: INK)
+_dep = t.depths(); _yp = {}
+for _i, _c in enumerate(t.get_terminals()): _yp[id(_c)] = _i + 1
+def _y(c):
+    if id(c) not in _yp: _yp[id(c)] = (_y(c.clades[0]) + _y(c.clades[-1])) / 2
+    return _yp[id(c)]
+for _c in t.get_nonterminals():
+    if _c.comment:
+        ax.text(_dep[_c] - 0.005, _y(_c) - 0.35, _c.comment, ha='right', va='bottom', fontsize=5.2, color=INK2,
+                bbox=dict(boxstyle='square,pad=0.05', fc='white', ec='none'), zorder=5)
 for txt in ax.texts:
-    txt.set_fontsize(5.6)
+    txt.set_fontsize(5.0)
     lab = txt.get_text().strip()
     for g in G:
         if lab.endswith(g): txt.set_color(INK); txt.set_fontweight('bold' if lab.startswith('D. rerio') else 'normal')
 for g in G:  # colour markers at tips of each teleost orthology group
     pass
 ax.set_axis_off()
-ax.set_title('A   Maximum-likelihood phylogeny of flotillins (LG+R4; SH-aLRT/UFBoot on nodes with ≥6 tips and UFBoot ≥ 70)',
+ax.set_title('A   Maximum-likelihood phylogeny of flotillins, 61 proteins from 20 species (LG+R4; SH-aLRT/UFBoot shown for paralog-group and major nodes)',
              loc='left', fontsize=8, color=INK)
 # coloured group bars
 ys = {c.name: i + 1 for i, c in enumerate(t.get_terminals())}
@@ -77,7 +91,7 @@ for r in csv.DictReader(open(f'{O}/flot_ref_exons.tsv'), delimiter='\t'):
     if r['species'] == 'Danio_rerio' and r['gene'] in G: ex['zebrafish ' + r['gene']] = (r['gene'], list(map(int, r['exon_lengths_nt'].split(','))))
     if r['species'] == 'Homo_sapiens': ex['human ' + r['gene']] = (None, list(map(int, r['exon_lengths_nt'].split(','))))
 order = ['human FLOT1', 'zebrafish flot1a', 'zebrafish flot1b', 'human FLOT2', 'zebrafish flot2a', 'zebrafish flot2b']
-ax2 = fig.add_axes([0.10, 0.04, 0.86, 0.22])
+ax2 = fig.add_axes([0.10, 0.03, 0.86, 0.18])
 for i, k in enumerate(order):
     g, L = ex[k]; x = 0; y = len(order) - i
     for j, l in enumerate(L):
@@ -151,8 +165,11 @@ a2.barh(y - 0.2, share.loc[order, 'flot1a_share_of_flot1'], height=0.38, color=C
 a2.barh(y + 0.2, 1 - share.loc[order, 'flot2a_share_of_flot2'], height=0.38, color=COL['flot2b'], label=it('flot2b') + ' share of ' + it('flot2'))
 a2.set_yticks(y); a2.set_yticklabels(order, fontsize=5.5); a2.invert_yaxis(); a2.set_xlim(0, 0.6)
 a2.set_xlabel('fraction of paralog-pair signal', fontsize=7); a2.grid(axis='x', color=GRID, lw=0.6); a2.set_axisbelow(True)
-a2.legend(fontsize=6, frameon=False, loc='lower right')
-a2.set_title('B   Share of the neural-biased paralogs', loc='left', fontsize=8)
+bs = pd.read_csv(f'{O}/expr/daniocell_share_bootstrap.tsv', sep='\t', index_col=0).loc[order]
+a2.errorbar(bs['flot1a_share'], y - 0.2, xerr=[bs['flot1a_share'] - bs['flot1a_lo'], bs['flot1a_hi'] - bs['flot1a_share']], fmt='none', ecolor=INK2, elinewidth=0.6, capsize=1.2)
+a2.errorbar(bs['flot2b_share'], y + 0.2, xerr=[bs['flot2b_share'] - bs['flot2b_lo'], bs['flot2b_hi'] - bs['flot2b_share']], fmt='none', ecolor=INK2, elinewidth=0.6, capsize=1.2)
+a2.legend(fontsize=6, frameon=True, framealpha=0.9, edgecolor='none', loc='center right')
+a2.set_title('B   Paralog share (95% bootstrap CI)', loc='left', fontsize=8)
 a3 = fig.add_axes([0.60, 0.10, 0.37, 0.34])
 for g in G:
     a3.plot(mid, stg[g], color=COL[g], lw=2, marker=MRK[g], ms=4, markeredgecolor='white', markeredgewidth=0.6)
@@ -163,8 +180,8 @@ a3.set_xlim(0, 135); a3.set_title('C   Developmental time course', loc='left', f
 save(fig, 'Fig3_daniocell')
 
 # ---------- Figure 4: optic nerve crush RGCs ----------
-nc = pd.read_csv(f'{O}/expr/onc_rgc_flot_normcounts.tsv', sep='\t')
-de = pd.read_csv(f'{O}/expr/onc_rgc_flot_DE.tsv', sep='\t')
+nc = pd.read_csv(f'{O}/expr/onc_rgc_flot_normcounts_raw_batch.tsv', sep='\t')
+de = pd.read_csv(f'{O}/expr/onc_rgc_flot_DE_raw_batch.tsv', sep='\t')
 tps = ['naive', '1dpi', '3dpi', '6dpi', '10dpi', '14dpi']; xs = [0, 1, 2, 3, 4, 5]
 fig, axs = plt.subplots(1, 5, figsize=(7.2, 2.1), sharex=True)
 rng = np.random.default_rng(1)
