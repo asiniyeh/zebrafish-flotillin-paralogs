@@ -4,7 +4,7 @@
   "license": "MIT",
   "creators": [
     {
-      "name": "Abu Siniyeh, Ahmad",
+      "name": "Abu Siniyeh, Ahmed",
       "affiliation": "Abdullah Al-Salem University, Kuwait",
       "orcid": "0000-0002-1175-5017"
     }
@@ -16,5 +16,5 @@
     "gene duplication",
     "optic nerve regeneration"
   ],
-  "description": "Scripts reproducing the gene-family, phylogenetic, relative-rate and expression analyses (adult tissues, Daniocell single-cell atlas, optic nerve crush RGC RNA-seq) of the four zebrafish flotillin paralogs."
+  "description": "Scripts reproducing the gene-family, phylogenetic, evolutionary-rate and expression analyses (adult tissues with a spotted gar comparison, Daniocell single-cell atlas, optic nerve crush RGC RNA-seq) of the four zebrafish flotillin paralogs. Version 1.1.0 corrects an isoform mismatch in version 1.0.0 that overstated the evolutionary rate of flot2b; do not use the phylogenetic, relative-rate, codon-model and domain results of version 1.0.0."
 }
