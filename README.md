@@ -12,6 +12,7 @@ Version 1.0.0 kept the longest isoform of each gene. Many *FLOT2* genes encode t
 | Script | What it does |
 |---|---|
 | `00_download.sh` | Downloads all public inputs into `./data` |
+| `00b_prepare.py` | Small inputs for the later scripts: run `prepare` before 01 (human queries, BLASTP hits) and `tables` after 01 (exon lengths, named protein set, functional sites) |
 | `01_extract_flot.py` | Finds flotillin genes in the 15 original RefSeq proteomes/annotations (name match + BLASTP vs human FLOT1/2), longest isoform, flanking genes |
 | `02_czillii_models.py` | (Exploratory, not in the manuscript) flotillin gene models in the *Coptodon zillii* genome |
 | `10_onc_rgc.R` | DESeq2 of FACS-purified RGCs after optic nerve crush (GSE289140); *tuba1a* positive control |
