@@ -1,0 +1,22 @@
+group	tissue_or_stage	libraries	flot2a_version1	flot2a_version2	flot2a_skipping	flot2b_version1	flot2b_exon2_to_version1	flot2b_exon2_to_other	version2_fraction	ci_low	ci_high
+Adult tissue	brain	6	343	127	5	335	111	1	0.27	0.207	0.349
+Adult tissue	eye (retina)	4	516	68	27	345	161	3	0.116	0.085	0.146
+Adult tissue	gill	3	294	3	1	168	49	0	0.01	0	0.029
+Adult tissue	heart	3	91	2	0	30	8	0	0.022	0	0.075
+Adult tissue	intestine	3	74	2	0	7	2	0	0.026	0	0.091
+Adult tissue	kidney	3	182	7	1	26	7	0	0.037	0.018	0.074
+Adult tissue	liver	3	46	0	1	2	2	0	0	0	0.077
+Adult tissue	muscle	3	72	2	2	9	4	0	0.027	0	0.093
+Adult tissue	skin	3	60	0	0	6	1	0	0	0	0.06
+Adult tissue	testis	2	164	6	0	209	96	0	0.035	0.016	0.075
+RGC	uninjured	6	34	29	0	102	12	0	0.46	0.343	0.582
+RGC	1 dpi	7	71	38	2	215	33	0	0.349	0.174	0.545
+RGC	3 dpi	6	191	113	0	344	47	0	0.372	0.311	0.427
+RGC	6 dpi	5	147	101	2	254	38	0	0.407	0.272	0.533
+RGC	10 dpi	5	162	93	3	300	36	0	0.365	0.308	0.426
+RGC	14 dpi	6	124	66	5	310	49	0	0.347	0.25	0.458
+Embryo	0 hpf	5	24	3	0	64	1	0	0.111	0	0.281
+Embryo	2 hpf	3	5	2	0	24	2	0	0.286	0	1
+Embryo	3.3 hpf	5	29	3	0	73	3	0	0.094	0	0.242
+Embryo	6 hpf	6	123	6	0	23	3	0	0.047	0.007	0.098
+Embryo	24 hpf	6	1025	16	0	109	7	0	0.015	0.007	0.025

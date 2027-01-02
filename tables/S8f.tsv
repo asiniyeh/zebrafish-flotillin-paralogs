@@ -1,0 +1,645 @@
+species	run	study	tissue	sample	flot1a	flot1b	flot2a	flot2b	unit	flot1a_share	flot2b_share
+Astatotilapia calliptera	ERR14905509	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	8.3754	23.6719	80.815	30.1952	TPM	0.261	0.272
+Astatotilapia calliptera	ERR14905510	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	1.0421	71.849	76.2853	11.4301	TPM	0.014	0.13
+Astatotilapia calliptera	ERR14905511	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	3.2674	45.041	73.4741	10.3599	TPM	0.068	0.124
+Astatotilapia calliptera	ERR14905512	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	1.8855	54.0277	67.6981	7.6371	TPM	0.034	0.101
+Astatotilapia calliptera	ERR6844168	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	10.2871	25.5373	63.4984	22.1536	TPM	0.287	0.259
+Astatotilapia calliptera	ERR6844169	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	17.0325	24.2583	85.8888	32.3682	TPM	0.413	0.274
+Astatotilapia calliptera	ERR6844170	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	12.9308	19.7554	72.6504	28.5916	TPM	0.396	0.282
+Astatotilapia calliptera	ERR6844171	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	6.9223	10.1251	68.7436	27.358	TPM	0.406	0.285
+Astatotilapia calliptera	ERR6844172	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	12.9955	16.4059	85.6471	28.4724	TPM	0.442	0.249
+Astatotilapia calliptera	ERR6844173	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	8.4312	15.7457	62.0424	24.0331	TPM	0.349	0.279
+Astatotilapia calliptera	ERR6844174	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	19.4399	22.6452	100.814	35.803	TPM	0.462	0.262
+Astatotilapia calliptera	ERR6844175	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	4.6024	10.5347	38.7889	12.1386	TPM	0.304	0.238
+Astatotilapia calliptera	ERR6844176	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	7.8608	11.948	54.935	21.392	TPM	0.397	0.28
+Astatotilapia calliptera	ERR6844177	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	4.5461	29.5867	77.6637	11.8512	TPM	0.133	0.132
+Astatotilapia calliptera	ERR6844178	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	2.3375	9.0402	29.8422	11.821	TPM	0.205	0.284
+Astatotilapia calliptera	ERR6844179	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	15.605	21.0847	93.3334	34.9165	TPM	0.425	0.272
+Astatotilapia calliptera	ERR6844180	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	8.7669	14.5289	55.2337	20.916	TPM	0.376	0.275
+Astatotilapia calliptera	ERR6844181	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	10.0423	26.8931	97.5995	28.0677	TPM	0.272	0.223
+Astatotilapia calliptera	ERR6844182	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	5.6055	11.1609	48.3896	18.6833	TPM	0.334	0.279
+Astatotilapia calliptera	ERR6844183	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	7.8714	12.1477	53.4308	22.5106	TPM	0.393	0.296
+Astatotilapia calliptera	ERR6844184	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	20.3046	20.4556	99.1927	52.7853	TPM	0.498	0.347
+Astatotilapia calliptera	ERR6844185	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	16.079	15.1853	84.0201	40.0315	TPM	0.514	0.323
+Astatotilapia calliptera	ERR6844186	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	25.3158	16.8711	98.5111	51.5633	TPM	0.6	0.344
+Astatotilapia calliptera	ERR6844187	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	15.9983	23.9383	93.3668	37.1391	TPM	0.401	0.285
+Astatotilapia calliptera	ERR6844188	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	30.902	17.3436	114.999	60.1092	TPM	0.641	0.343
+Astatotilapia calliptera	ERR6844189	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	24.2933	16.828	120.139	60.8612	TPM	0.591	0.336
+Astatotilapia calliptera	ERR6844190	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	16.4391	22.0744	91.4755	43.5652	TPM	0.427	0.323
+Astatotilapia calliptera	ERR6844191	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	18.0731	14.7879	89.0897	48.1231	TPM	0.55	0.351
+Astatotilapia calliptera	ERR6844192	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	11.2717	23.1277	64.5939	20.1432	TPM	0.328	0.238
+Astatotilapia calliptera	ERR6844193	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	17.7966	17.3119	124.925	70.4829	TPM	0.507	0.361
+Astatotilapia calliptera	ERR6844194	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	9.3038	13.3281	56.7037	27.4016	TPM	0.411	0.326
+Astatotilapia calliptera	ERR6844195	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	14.7052	12.9071	89.0681	46.4311	TPM	0.533	0.343
+Astatotilapia calliptera	ERR6844196	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	15.4937	9.5326	72.9593	41.8265	TPM	0.619	0.364
+Astatotilapia calliptera	ERR6844197	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	5.4873	126.409	156.087	16.9045	TPM	0.042	0.098
+Astatotilapia calliptera	ERR6844198	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.0008	24.7443	61.1901	12.0672	TPM	0.039	0.165
+Astatotilapia calliptera	ERR6844199	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.8197	33.7461	71.6881	13.0493	TPM	0.024	0.154
+Astatotilapia calliptera	ERR6844200	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.8232	74.1087	122.961	18.5859	TPM	0.011	0.131
+Astatotilapia calliptera	ERR6844201	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.3326	22.6147	62.4409	22.5362	TPM	0.014	0.265
+Astatotilapia calliptera	ERR6844202	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.0858	23.4793	51.965	20.6248	TPM	0.044	0.284
+Astatotilapia calliptera	ERR6844203	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.8209	36.232	79.3098	12.0023	TPM	0.072	0.131
+Astatotilapia calliptera	ERR6844204	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.6691	21.1488	41.1749	14.8504	TPM	0.031	0.265
+Astatotilapia calliptera	ERR6844205	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	3.0003	22.0106	48.6027	8.5273	TPM	0.12	0.149
+Astatotilapia calliptera	ERR6844206	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	3.007	23.8692	50.2546	13.289	TPM	0.112	0.209
+Astatotilapia calliptera	ERR6844207	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.5688	41.7928	71.8975	17.6323	TPM	0.058	0.197
+Astatotilapia calliptera	ERR6844208	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.6652	30.8076	69.9965	10.7293	TPM	0.08	0.133
+Astatotilapia calliptera	ERR6844209	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.1284	16.3538	34.9059	12.3851	TPM	0.115	0.262
+Astatotilapia calliptera	ERR6844210	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.561	36.7597	72.3243	13.3821	TPM	0.041	0.156
+Astatotilapia calliptera	ERR6844211	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.4764	39.53	66.6406	16.8365	TPM	0.036	0.202
+Astatotilapia calliptera	ERR6844212	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.8713	46.5764	93.4419	16.0194	TPM	0.058	0.146
+Astatotilapia calliptera	ERR6844213	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.175	61.5783	79.1887	13.4535	TPM	0.034	0.145
+Astatotilapia calliptera	ERR6844214	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.6271	53.4562	99.4587	12.921	TPM	0.03	0.115
+Astatotilapia calliptera	ERR6844215	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.4305	29.811	75.0945	15.8167	TPM	0.075	0.174
+Astatotilapia calliptera	ERR6844216	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.0569	50.7404	90.5772	24.6142	TPM	0.039	0.214
+Astatotilapia calliptera	ERR6844217	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.1542	49.2223	74.5659	22.5886	TPM	0.042	0.233
+Astatotilapia calliptera	ERR6844218	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.9882	35.5187	69.7604	18.6989	TPM	0.027	0.211
+Astatotilapia calliptera	ERR6844219	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.909	25.5754	55.3593	18.0906	TPM	0.034	0.246
+Astatotilapia calliptera	ERR6844220	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.446	43.6377	67.4559	22.6423	TPM	0.053	0.251
+Astatotilapia calliptera	ERR6844221	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.2548	21.4966	53.5157	12.8995	TPM	0.055	0.194
+Astatotilapia calliptera	ERR6844222	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.6014	41.1319	80.6649	13.6445	TPM	0.037	0.145
+Astatotilapia calliptera	ERR6844223	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.1966	38.6274	76.491	19.0726	TPM	0.03	0.2
+Astatotilapia calliptera	ERR6844224	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.1062	32.6553	69.5737	15.8944	TPM	0.061	0.186
+Astatotilapia calliptera	ERR6844225	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.1784	39.0609	83.6988	17.2031	TPM	0.053	0.17
+Astatotilapia calliptera	ERR6844226	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.7327	31.9172	61.9614	17.8049	TPM	0.051	0.223
+Astatotilapia calliptera	ERR6844227	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.3103	48.4216	89.8262	18.5557	TPM	0.026	0.171
+Astatotilapia calliptera	ERR6844228	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	3.1839	27.5151	48.3651	15.9101	TPM	0.104	0.248
+Astatotilapia calliptera	ERR6844229	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.8066	69.3838	111.548	12.6948	TPM	0.011	0.102
+Astatotilapia calliptera	ERR6844230	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0564	10.2161	17.1025	2.2864	TPM	0.005	0.118
+Astatotilapia calliptera	ERR6844231	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	6.0697	12.8956	2.809	TPM	0	0.179
+Astatotilapia calliptera	ERR6844232	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	35.9301	32.3489	5.269	TPM	0	0.14
+Astatotilapia calliptera	ERR6844233	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	88.1791	92.934	7.0539	TPM	0	0.071
+Astatotilapia calliptera	ERR6844234	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1056	13.5631	19.9581	8.4867	TPM	0.008	0.298
+Astatotilapia calliptera	ERR6844235	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1065	19.107	25.8406	4.9092	TPM	0.006	0.16
+Astatotilapia calliptera	ERR6844236	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.2029	14.4336	23.1617	5.9864	TPM	0.014	0.205
+Astatotilapia calliptera	ERR6844237	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1429	17.2211	24.9953	7.9585	TPM	0.008	0.242
+Astatotilapia calliptera	ERR6844238	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0444	25.2486	20.0744	5.6599	TPM	0.002	0.22
+Astatotilapia calliptera	ERR6844239	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0905	41.1508	26.7531	5.5667	TPM	0.002	0.172
+Astatotilapia calliptera	ERR6844240	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.133	13.5408	22.1067	2.7444	TPM	0.01	0.11
+Astatotilapia calliptera	ERR6844241	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1155	13.155	23.6956	6.989	TPM	0.009	0.228
+Astatotilapia calliptera	ERR6844242	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0327	10.4836	13.2674	1.3586	TPM	0.003	0.093
+Astatotilapia calliptera	ERR6844243	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.168	11.3947	12.0784	2.4244	TPM	0.015	0.167
+Astatotilapia calliptera	ERR6844244	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0436	19.1276	19.5031	6.3941	TPM	0.002	0.247
+Astatotilapia calliptera	ERR6844245	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	23.0129	21.2151	5.2113	TPM	0	0.197
+Astatotilapia calliptera	ERR6844246	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.6312	35.0345	46.9709	9.5059	TPM	0.018	0.168
+Astatotilapia calliptera	ERR6844247	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0841	12.999	19.8097	8.9823	TPM	0.006	0.312
+Astatotilapia calliptera	ERR6844248	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1469	9.4776	13.7609	1.3819	TPM	0.015	0.091
+Astatotilapia calliptera	ERR6844249	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.3232	13.5805	34.1466	5.9625	TPM	0.023	0.149
+Astatotilapia calliptera	ERR6844250	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.5585	16.235	23.4873	6.2062	TPM	0.033	0.209
+Astatotilapia calliptera	ERR6844251	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0578	8.1545	12.2621	5.7178	TPM	0.007	0.318
+Astatotilapia calliptera	ERR6844252	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1417	36.4909	21.6175	10.7178	TPM	0.004	0.331
+Astatotilapia calliptera	ERR6844253	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0721	14.2919	21.133	7.1093	TPM	0.005	0.252
+Astatotilapia calliptera	ERR6844254	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.1901	9.2706	21.335	5.3328	TPM	0.02	0.2
+Astatotilapia calliptera	ERR6844255	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	27.8091	20.3063	5.0977	TPM	0	0.201
+Astatotilapia calliptera	ERR6844256	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0322	70.6382	33.1668	2.4618	TPM	0	0.069
+Astatotilapia calliptera	ERR6844345	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	2.9516	31.5642	57.6686	13.3274	TPM	0.086	0.188
+Astatotilapia calliptera	ERR6844346	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.1677	17.4234	48.9853	8.0678	TPM	0.063	0.141
+Astatotilapia calliptera	ERR6844347	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.5567	19.9879	43.3249	9.8858	TPM	0.072	0.186
+Astatotilapia calliptera	ERR6844348	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.9597	19.8044	65.9566	7.8994	TPM	0.09	0.107
+Astatotilapia calliptera	ERR6844349	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	2.9755	13.4556	49.9287	18.3352	TPM	0.181	0.269
+Astatotilapia calliptera	ERR6844350	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	4.6997	12.9704	43.1743	16.2603	TPM	0.266	0.274
+Astatotilapia calliptera	ERR6844351	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	13.9231	10.3821	44.3351	21.1208	TPM	0.573	0.323
+Astatotilapia calliptera	ERR6844352	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	0.686	7.7555	16.5689	4.661	TPM	0.081	0.22
+Astatotilapia calliptera	ERR6844353	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	5.7349	6.7193	38.2104	23.0552	TPM	0.46	0.376
+Astatotilapia calliptera	ERR6844354	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	3.1652	8.1137	29.8686	13.4341	TPM	0.281	0.31
+Astatotilapia calliptera	ERR6844355	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	7.4611	9.4778	52.6498	40.878	TPM	0.44	0.437
+Astatotilapia calliptera	ERR6844356	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	10.1752	13.8903	83.7297	35.0323	TPM	0.423	0.295
+Astatotilapia calliptera	ERR6844357	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.132	28.4188	49.5238	12.6026	TPM	0.07	0.203
+Astatotilapia calliptera	ERR6844358	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.9721	33.4294	66.3225	15.7792	TPM	0.056	0.192
+Astatotilapia calliptera	ERR6844359	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.278	23.601	75.2431	14.595	TPM	0.051	0.162
+Astatotilapia calliptera	ERR6844360	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	10.0612	15.1258	3.2016	TPM	0	0.175
+Astatotilapia calliptera	ERR6844361	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	7.9115	14.8843	48.3043	17.7986	TPM	0.347	0.269
+Astatotilapia calliptera	ERR6844362	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	10.2489	56.5903	100.083	34.1738	TPM	0.153	0.255
+Astatotilapia calliptera	ERR6844363	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	2.5521	34.6567	54.1957	13.0143	TPM	0.069	0.194
+Astatotilapia calliptera	ERR6844364	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.6349	17.7836	48.203	7.2436	TPM	0.084	0.131
+Astatotilapia calliptera	ERR6844365	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.2783	19.9036	42.959	8.477	TPM	0.06	0.165
+Astatotilapia calliptera	ERR6844366	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	2.0959	20.4243	66.1538	7.8954	TPM	0.093	0.107
+Astatotilapia calliptera	ERR6844367	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	3.1536	12.8117	49.7157	15.9159	TPM	0.198	0.243
+Astatotilapia calliptera	ERR6844368	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	4.3704	12.2137	43.999	15.7177	TPM	0.264	0.263
+Astatotilapia calliptera	ERR6844369	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	10.8123	10.6927	47.5701	20.607	TPM	0.503	0.302
+Astatotilapia calliptera	ERR6844370	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	0.847	7.6608	17.4144	5.5623	TPM	0.1	0.242
+Astatotilapia calliptera	ERR6844371	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	5.1862	5.7363	40.2085	22.2735	TPM	0.475	0.356
+Astatotilapia calliptera	ERR6844372	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	2.8723	8.2009	30.0792	14.1983	TPM	0.259	0.321
+Astatotilapia calliptera	ERR6844373	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	8.2264	10.2056	56.7947	38.7705	TPM	0.446	0.406
+Astatotilapia calliptera	ERR6844374	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	12.8997	12.9034	84.3009	35.0197	TPM	0.5	0.293
+Astatotilapia calliptera	ERR6844375	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.5906	27.0268	50.7848	11.8161	TPM	0.056	0.189
+Astatotilapia calliptera	ERR6844376	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.0283	33.7763	64.1526	15.2744	TPM	0.03	0.192
+Astatotilapia calliptera	ERR6844377	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	1.7679	23.6762	75.4946	14.7586	TPM	0.069	0.164
+Astatotilapia calliptera	ERR6844378	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0	10.7095	15.5114	2.0783	TPM	0	0.118
+Astatotilapia calliptera	ERR6844379	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	9.5661	15.9501	47.1928	17.5144	TPM	0.375	0.271
+Astatotilapia calliptera	ERR6844380	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	8.2941	52.7133	104.405	33.6778	TPM	0.136	0.244
+Astatotilapia calliptera	ERR6844381	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	1.5271	22.457	46.7873	17.7761	TPM	0.064	0.275
+Astatotilapia calliptera	ERR6844382	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	0.6767	6.9245	30.2028	3.1633	TPM	0.089	0.095
+Astatotilapia calliptera	ERR6844383	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	1.0513	7.7082	27.1654	5.5328	TPM	0.12	0.169
+Astatotilapia calliptera	ERR6844384	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	0.8729	4.1906	16.9475	10.3155	TPM	0.172	0.378
+Astatotilapia calliptera	ERR6844385	PRJEB27810	eye	eye (Astatotilapia calliptera, male)	5.1843	10.7062	56.2301	19.2224	TPM	0.326	0.255
+Astatotilapia calliptera	ERR6844386	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.42	15.6089	43.6167	15.3614	TPM	0.026	0.26
+Astatotilapia calliptera	ERR6844387	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	0.1607	10.9492	39.5569	14.2455	TPM	0.014	0.265
+Astatotilapia calliptera	ERR6844388	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	2.4095	22.6097	56.6593	19.6657	TPM	0.096	0.258
+Astatotilapia calliptera	ERR6844389	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.0628	88.0531	29.2382	8.6879	TPM	0.001	0.229
+Astatotilapia calliptera	ERR6844390	PRJEB27810	gill	gills (Astatotilapia calliptera, male)	2.6787	17.8505	52.3313	11.4469	TPM	0.13	0.179
+Astatotilapia calliptera	ERR6844391	PRJEB27810	liver	liver (Astatotilapia calliptera, male)	0.3568	9.0039	16.2282	3.7347	TPM	0.038	0.187
+Astatotilapia calliptera	ERR6844392	PRJEB27810	fin	anal fin (Astatotilapia calliptera, male)	3.7626	21.526	41.7991	10.6846	TPM	0.149	0.204
+Astatotilapia calliptera	SRR27468353	PRJNA1062739	brain	Brain (male) (Astatotilapia calliptera)	29.1272	17.0967	87.2332	106.775	TPM	0.63	0.55
+Astatotilapia calliptera	SRR27468354	PRJNA1062739	brain	Brain (male) (Astatotilapia calliptera)	38.6778	18.0459	92.0029	101.824	TPM	0.682	0.525
+Astatotilapia calliptera	SRR27468355	PRJNA1062739	brain	Brain (male) (Astatotilapia calliptera)	40.6591	21.2327	88.2611	82.6446	TPM	0.657	0.484
+Astatotilapia calliptera	SRR27468356	PRJNA1062739	brain	Brain (female) (Astatotilapia calliptera)	42.7078	17.031	86.7032	102.3	TPM	0.715	0.541
+Astatotilapia calliptera	SRR27468357	PRJNA1062739	brain	Brain (female) (Astatotilapia calliptera)	36.727	24.9505	89.788	105.177	TPM	0.595	0.539
+Astatotilapia calliptera	SRR27468358	PRJNA1062739	brain	Brain (female) (Astatotilapia calliptera)	54.2205	36.3621	124.119	112.452	TPM	0.599	0.475
+Astatotilapia calliptera	SRR27468371	PRJNA1062739	testis	Testes (Astatotilapia calliptera)	25.959	13.9219	54.1125	27.8188	TPM	0.651	0.34
+Astatotilapia calliptera	SRR27468372	PRJNA1062739	testis	Testes (Astatotilapia calliptera)	42.551	20.4959	55.4935	47.7316	TPM	0.675	0.462
+Astatotilapia calliptera	SRR27468373	PRJNA1062739	testis	Testes (Astatotilapia calliptera)	26.0519	16.0359	42.9765	32.882	TPM	0.619	0.433
+Astatotilapia calliptera	SRR27468374	PRJNA1062739	testis	Testes (Astatotilapia calliptera)	36.3932	14.6235	52.9461	35.3074	TPM	0.713	0.4
+Astatotilapia calliptera	SRR27468375	PRJNA1062739	ovary	Ovary (Astatotilapia calliptera)	13.6399	16.3557	24.9323	40.7693	TPM	0.455	0.621
+Astatotilapia calliptera	SRR27468376	PRJNA1062739	ovary	Ovary (Astatotilapia calliptera)	8.671	13.9394	25.1161	27.0117	TPM	0.383	0.518
+Astatotilapia calliptera	SRR27468377	PRJNA1062739	ovary	Ovary (Astatotilapia calliptera)	12.3728	25.9954	38.6278	43.6071	TPM	0.322	0.53
+Astatotilapia calliptera	SRR27468378	PRJNA1062739	ovary	Ovary (Astatotilapia calliptera)	0.6242	5.308	11.8916	16.0099	TPM	0.105	0.574
+Gasterosteus aculeatus	DRR146968	PRJDB7243	brain	brain (Gasterosteus aculeatus, male)	50.7121	251.309	114.268	46.1647	TPM	0.168	0.288
+Gasterosteus aculeatus	DRR146969	PRJDB7243	brain	brain (Gasterosteus aculeatus, female)	15.5081	305.394	122.848	23.5504	TPM	0.048	0.161
+Gasterosteus aculeatus	DRR146970	PRJDB7243	brain	brain (Gasterosteus aculeatus, male)	14.9546	209.559	132.627	34.5286	TPM	0.067	0.207
+Gasterosteus aculeatus	DRR146971	PRJDB7243	brain	brain (Gasterosteus aculeatus, female)	20.9336	261.344	121.631	64.4317	TPM	0.074	0.346
+Gasterosteus aculeatus	DRR146972	PRJDB7243	brain	brain (Gasterosteus aculeatus, male)	25.1584	236.311	70.1254	72.5803	TPM	0.096	0.509
+Gasterosteus aculeatus	DRR146973	PRJDB7243	brain	brain (Gasterosteus aculeatus, female)	8.8424	205.651	154.431	71.6664	TPM	0.041	0.317
+Gasterosteus aculeatus	DRR146974	PRJDB7243	brain	brain (Gasterosteus aculeatus, male)	23.6611	272.734	126.895	76.4439	TPM	0.08	0.376
+Gasterosteus aculeatus	DRR146982	PRJDB7243	gill	gill (Gasterosteus aculeatus, male)	0.449	205.944	162.303	3.7378	TPM	0.002	0.023
+Gasterosteus aculeatus	DRR146983	PRJDB7243	gill	gill (Gasterosteus aculeatus, female)	0.4104	224.364	131.201	5.1242	TPM	0.002	0.038
+Gasterosteus aculeatus	DRR146984	PRJDB7243	gill	gill (Gasterosteus aculeatus, male)	0.3544	255.536	145.443	5.6915	TPM	0.001	0.038
+Gasterosteus aculeatus	DRR146985	PRJDB7243	gill	gill (Gasterosteus aculeatus, female)	0	215.039	139.437	12.3724	TPM	0	0.081
+Gasterosteus aculeatus	DRR146986	PRJDB7243	gill	gill (Gasterosteus aculeatus, male)	1.7232	237.431	173.097	13.7939	TPM	0.007	0.074
+Gasterosteus aculeatus	DRR146987	PRJDB7243	gill	gill (Gasterosteus aculeatus, female)	0.1628	256.83	172.755	8.1293	TPM	0.001	0.045
+Gasterosteus aculeatus	DRR146988	PRJDB7243	gill	gill (Gasterosteus aculeatus, male)	1.6827	253.191	141.958	7.2256	TPM	0.007	0.048
+Gasterosteus aculeatus	DRR147010	PRJDB7243	liver	liver (Gasterosteus aculeatus, male)	0	107.94	22.2316	0.1983	TPM	0	0.009
+Gasterosteus aculeatus	DRR147011	PRJDB7243	liver	liver (Gasterosteus aculeatus, female)	0	126.611	75.2966	3.2828	TPM	0	0.042
+Gasterosteus aculeatus	DRR147012	PRJDB7243	liver	liver (Gasterosteus aculeatus, male)	0.1181	134.419	40.1996	0.0578	TPM	0.001	0.001
+Gasterosteus aculeatus	DRR147013	PRJDB7243	liver	liver (Gasterosteus aculeatus, female)	0	33.0617	21.4365	8.9327	TPM	0	0.294
+Gasterosteus aculeatus	DRR147014	PRJDB7243	liver	liver (Gasterosteus aculeatus, male)	0.316	155.556	28.131	3.5585	TPM	0.002	0.112
+Gasterosteus aculeatus	DRR147015	PRJDB7243	liver	liver (Gasterosteus aculeatus, female)	0	28.3417	18.8058	0.7773	TPM	0	0.04
+Gasterosteus aculeatus	DRR147016	PRJDB7243	liver	liver (Gasterosteus aculeatus, male)	0	125.308	31.1811	0.9155	TPM	0	0.029
+Gasterosteus aculeatus	DRR147025	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, female)	0	154.792	21.4197	20.7752	TPM	0	0.492
+Gasterosteus aculeatus	DRR147026	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, male)	0	135.812	35.4133	3.2725	TPM	0	0.085
+Gasterosteus aculeatus	DRR147027	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, female)	0.1693	86.2986	46.6298	0.1105	TPM	0.002	0.002
+Gasterosteus aculeatus	DRR147028	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, male)	0.1684	106.695	22.3654	0.1649	TPM	0.002	0.007
+Gasterosteus aculeatus	DRR147029	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, female)	0.1611	133.637	32.0438	5.627	TPM	0.001	0.149
+Gasterosteus aculeatus	DRR147030	PRJDB7243	muscle	pectoral muscle aductor (Gasterosteus aculeatus, male)	0.2792	80.4029	51.3658	0.5469	TPM	0.003	0.011
+Gasterosteus aculeatus	DRR147038	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, male)	30.1972	189.96	168.563	5.8011	TPM	0.137	0.033
+Gasterosteus aculeatus	DRR147039	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, female)	10.2321	211.545	170.755	7.0637	TPM	0.046	0.04
+Gasterosteus aculeatus	DRR147040	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, male)	32.6433	173.395	146.999	13.7671	TPM	0.158	0.086
+Gasterosteus aculeatus	DRR147041	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, female)	38.2141	113.705	132.652	13.8243	TPM	0.252	0.094
+Gasterosteus aculeatus	DRR147042	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, male)	23.0145	117.71	97.9236	2.0353	TPM	0.164	0.02
+Gasterosteus aculeatus	DRR147043	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, female)	42.9727	189.727	206.186	11.6432	TPM	0.185	0.053
+Gasterosteus aculeatus	DRR147044	PRJDB7243	pituitary	pituitary gland (Gasterosteus aculeatus, male)	35.7469	192.301	123.718	11.5209	TPM	0.157	0.085
+Gasterosteus aculeatus	DRR528371	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.4411	294.024	141.903	8.6952	TPM	0.001	0.058
+Gasterosteus aculeatus	DRR528372	PRJDB17468	gill	Gill (Gasterosteus aculeatus, female)	0.6054	328.32	185.627	10.8517	TPM	0.002	0.055
+Gasterosteus aculeatus	DRR528373	PRJDB17468	gill	Gill (Gasterosteus aculeatus, female)	2.0322	334.424	172.478	10.9247	TPM	0.006	0.06
+Gasterosteus aculeatus	DRR528374	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	2.0106	295.086	140.696	8.0483	TPM	0.007	0.054
+Gasterosteus aculeatus	DRR528375	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.6117	274.888	140.359	8.6307	TPM	0.002	0.058
+Gasterosteus aculeatus	DRR528376	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.6348	249.999	148.577	9.4742	TPM	0.003	0.06
+Gasterosteus aculeatus	DRR528377	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	2.0486	241.76	141.865	7.5234	TPM	0.008	0.05
+Gasterosteus aculeatus	DRR528378	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	1.0254	249.435	137.236	6.4587	TPM	0.004	0.045
+Gasterosteus aculeatus	DRR528379	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.4583	267.696	135.03	11.003	TPM	0.002	0.075
+Gasterosteus aculeatus	DRR528380	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.7708	301.29	146.023	11.8083	TPM	0.003	0.075
+Gasterosteus aculeatus	DRR528381	PRJDB17468	gill	Gill (Gasterosteus aculeatus, male)	0.7796	307.857	152.641	7.9869	TPM	0.003	0.05
+Gasterosteus aculeatus	DRR528382	PRJDB17468	gill	Gill (Gasterosteus aculeatus, female)	0.3534	290.523	146.56	12.3456	TPM	0.001	0.078
+Gasterosteus aculeatus	DRR668101	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, male)	0.1919	242.441	120.402	3.6328	TPM	0.001	0.029
+Gasterosteus aculeatus	DRR668102	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, male)	0.0718	228.872	130.142	6.0129	TPM	0	0.044
+Gasterosteus aculeatus	DRR668103	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, male)	0	232.852	127.32	4.6172	TPM	0	0.035
+Gasterosteus aculeatus	DRR668104	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, male)	0.1339	213.646	110.757	5.9989	TPM	0.001	0.051
+Gasterosteus aculeatus	DRR668105	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.0663	214.796	115.412	3.5708	TPM	0	0.03
+Gasterosteus aculeatus	DRR668106	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.1365	169.351	103.697	4.8468	TPM	0.001	0.045
+Gasterosteus aculeatus	DRR668107	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.2226	173.315	93.891	2.5342	TPM	0.001	0.026
+Gasterosteus aculeatus	DRR668108	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.0643	137.812	87.3025	3.4333	TPM	0	0.038
+Gasterosteus aculeatus	DRR668109	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	29.793	255.644	112.282	56.1307	TPM	0.104	0.333
+Gasterosteus aculeatus	DRR668110	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0	252.871	260.867	12.518	TPM	0	0.046
+Gasterosteus aculeatus	DRR668111	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.7536	189.95	127.898	4.0589	TPM	0.004	0.031
+Gasterosteus aculeatus	DRR668112	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0.1709	174.338	93.4558	4.6297	TPM	0.001	0.047
+Gasterosteus aculeatus	DRR668113	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	24.355	240.972	124.038	48.2379	TPM	0.092	0.28
+Gasterosteus aculeatus	DRR668114	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	12.1914	104.507	60.1392	18.7922	TPM	0.104	0.238
+Gasterosteus aculeatus	DRR668115	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	1.0896	274.887	240.731	11.2938	TPM	0.004	0.045
+Gasterosteus aculeatus	DRR668116	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.2584	172.584	107.242	3.9227	TPM	0.001	0.035
+Gasterosteus aculeatus	DRR668117	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0	211.648	108.031	5.4722	TPM	0	0.048
+Gasterosteus aculeatus	DRR668118	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	24.592	253.635	101.113	66.6762	TPM	0.088	0.397
+Gasterosteus aculeatus	DRR668119	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	10.4606	120.116	72.6239	16.7953	TPM	0.08	0.188
+Gasterosteus aculeatus	DRR668120	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0.6428	273.468	221.286	21.1668	TPM	0.002	0.087
+Gasterosteus aculeatus	DRR668121	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0	184.76	114.662	7.0807	TPM	0	0.058
+Gasterosteus aculeatus	DRR668122	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0	186.591	67.2827	6.4188	TPM	0	0.087
+Gasterosteus aculeatus	DRR668123	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	18.9978	240.884	106.272	51.5397	TPM	0.073	0.327
+Gasterosteus aculeatus	DRR668124	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	10.8366	130.488	67.1461	20.4433	TPM	0.077	0.233
+Gasterosteus aculeatus	DRR668125	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0.4482	262.214	259.883	16.1535	TPM	0.002	0.059
+Gasterosteus aculeatus	DRR668126	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.0959	184.222	107.352	4.0368	TPM	0.001	0.036
+Gasterosteus aculeatus	DRR668127	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0	164.244	95.2854	4.8061	TPM	0	0.048
+Gasterosteus aculeatus	DRR668128	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	30.1313	243.947	100.189	45.6947	TPM	0.11	0.313
+Gasterosteus aculeatus	DRR668129	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	15.57	120.544	66.7771	17.5621	TPM	0.114	0.208
+Gasterosteus aculeatus	DRR668130	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0	239.703	185.313	14.6364	TPM	0	0.073
+Gasterosteus aculeatus	DRR668131	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0	163.41	95.2912	1.6037	TPM	0	0.017
+Gasterosteus aculeatus	DRR668132	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0.0529	153.842	73.0369	6.7809	TPM	0	0.085
+Gasterosteus aculeatus	DRR668133	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	21.9682	238.062	111.157	51.3785	TPM	0.084	0.316
+Gasterosteus aculeatus	DRR668134	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0.7647	144.118	120.512	9.0497	TPM	0.005	0.07
+Gasterosteus aculeatus	DRR668135	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0	176.129	107.795	3.9134	TPM	0	0.035
+Gasterosteus aculeatus	DRR668136	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0.2049	179.165	63.7036	5.3682	TPM	0.001	0.078
+Gasterosteus aculeatus	DRR668137	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	23.9004	249.756	89.6176	58.6344	TPM	0.087	0.396
+Gasterosteus aculeatus	DRR668138	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	6.0428	119.054	73.7529	18.1235	TPM	0.048	0.197
+Gasterosteus aculeatus	DRR668139	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0.2581	143.724	95.9371	7.3922	TPM	0.002	0.072
+Gasterosteus aculeatus	DRR668140	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0.6049	212.562	119.233	6.0422	TPM	0.003	0.048
+Gasterosteus aculeatus	DRR668141	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0.1131	230.664	97.9966	7.8613	TPM	0	0.074
+Gasterosteus aculeatus	DRR668142	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	13.8067	247.13	94.7729	51.4168	TPM	0.053	0.352
+Gasterosteus aculeatus	DRR668143	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	4.0512	107.356	51.2964	17.0272	TPM	0.036	0.249
+Gasterosteus aculeatus	DRR668144	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0.6586	146.685	96.0748	12.9808	TPM	0.004	0.119
+Gasterosteus aculeatus	DRR668145	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0	194.652	105.234	3.6134	TPM	0	0.033
+Gasterosteus aculeatus	DRR668146	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0	165.861	76.1557	7.506	TPM	0	0.09
+Gasterosteus aculeatus	DRR668147	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	20.7029	236.514	111.542	61.0172	TPM	0.08	0.354
+Gasterosteus aculeatus	DRR668148	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	7.7975	114.272	70.5798	17.1817	TPM	0.064	0.196
+Gasterosteus aculeatus	DRR668149	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	0	161.972	138.969	15.6811	TPM	0	0.101
+Gasterosteus aculeatus	DRR668150	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	0	173.132	134.192	3.6227	TPM	0	0.026
+Gasterosteus aculeatus	DRR668151	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0	154.202	80.1268	5.4513	TPM	0	0.064
+Gasterosteus aculeatus	DRR668152	PRJDB20595	brain	Brain (Gasterosteus aculeatus, female)	31.7585	253.946	92.9237	59.924	TPM	0.111	0.392
+Gasterosteus aculeatus	DRR668153	PRJDB20595	eye	Eyes (Gasterosteus aculeatus, female)	8.8241	122.814	64.5295	17.0713	TPM	0.067	0.209
+Gasterosteus aculeatus	DRR668154	PRJDB20595	kidney	Kidney (Gasterosteus aculeatus, female)	1.7314	176.587	122.585	27.3183	TPM	0.01	0.182
+Gasterosteus aculeatus	DRR668155	PRJDB20595	skin	Throat skin (Gasterosteus aculeatus, female)	1.3519	215.499	119.818	7.1613	TPM	0.006	0.056
+Gasterosteus aculeatus	DRR668156	PRJDB20595	skin	Ventral skin (Gasterosteus aculeatus, female)	0.5123	227.135	81.9821	8.4283	TPM	0.002	0.093
+Gasterosteus aculeatus	ERR770590	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.1289	204.485	107.152	8.1995	TPM	0.005	0.071
+Gasterosteus aculeatus	ERR770592	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	208.129	100.224	10.3696	TPM	0	0.094
+Gasterosteus aculeatus	ERR770593	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.4964	209.753	101.713	7.7775	TPM	0.002	0.071
+Gasterosteus aculeatus	ERR770594	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	146.583	95.7337	12.4781	TPM	0	0.115
+Gasterosteus aculeatus	ERR770595	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.5634	160.357	101.562	11.3107	TPM	0.004	0.1
+Gasterosteus aculeatus	ERR770596	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.3431	173.31	137.281	11.3993	TPM	0.008	0.077
+Gasterosteus aculeatus	ERR770597	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.3327	177.792	132.558	15.6393	TPM	0.002	0.106
+Gasterosteus aculeatus	ERR770598	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.1577	146.082	65.5022	7.2587	TPM	0.001	0.1
+Gasterosteus aculeatus	ERR770599	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.3807	138.233	61.8405	6.8978	TPM	0.003	0.1
+Gasterosteus aculeatus	ERR770600	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.682	164.093	109.103	6.774	TPM	0.004	0.058
+Gasterosteus aculeatus	ERR770601	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.4397	163.786	117.852	5.2873	TPM	0.009	0.043
+Gasterosteus aculeatus	ERR770602	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5909	180.315	126.95	10.7051	TPM	0.003	0.078
+Gasterosteus aculeatus	ERR770603	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	179.906	130.813	10.0573	TPM	0	0.071
+Gasterosteus aculeatus	ERR770604	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.9161	167.517	73.6744	10.2275	TPM	0.005	0.122
+Gasterosteus aculeatus	ERR770605	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	178.214	76.7537	9.8573	TPM	0	0.114
+Gasterosteus aculeatus	ERR770606	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.3038	129.788	78.3458	8.0867	TPM	0.01	0.094
+Gasterosteus aculeatus	ERR770607	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.7907	132.614	98.2294	7.6147	TPM	0.006	0.072
+Gasterosteus aculeatus	ERR770608	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.9563	100.128	69.916	7.407	TPM	0.009	0.096
+Gasterosteus aculeatus	ERR770609	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.7028	103.512	63.8214	6.8789	TPM	0.016	0.097
+Gasterosteus aculeatus	ERR770610	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	163.537	112.85	9.4801	TPM	0	0.077
+Gasterosteus aculeatus	ERR770611	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	145.275	105.7	8.8203	TPM	0	0.077
+Gasterosteus aculeatus	ERR770612	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.3917	95.1174	63.5167	3.8357	TPM	0.004	0.057
+Gasterosteus aculeatus	ERR770613	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0	88.3564	64.4493	4.5267	TPM	0	0.066
+Gasterosteus aculeatus	ERR770614	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5188	148.137	77.1749	7.5366	TPM	0.003	0.089
+Gasterosteus aculeatus	ERR770615	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.7113	144.807	73.5343	5.3406	TPM	0.005	0.068
+Gasterosteus aculeatus	ERR770616	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.231	102.225	102.419	7.8363	TPM	0.012	0.071
+Gasterosteus aculeatus	ERR770617	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.9126	107.518	111.943	7.0219	TPM	0.008	0.059
+Gasterosteus aculeatus	ERR770618	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.6348	157.988	96.8479	8.2895	TPM	0.004	0.079
+Gasterosteus aculeatus	ERR770619	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.2121	146.89	93.2889	13.0575	TPM	0.008	0.123
+Gasterosteus aculeatus	ERR770620	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.5405	117.173	86.0288	7.2336	TPM	0.005	0.078
+Gasterosteus aculeatus	ERR770621	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.8473	121.394	94.8704	6.2236	TPM	0.007	0.062
+Gasterosteus aculeatus	ERR770622	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	170.17	97.108	9.6758	TPM	0	0.091
+Gasterosteus aculeatus	ERR770623	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.4754	149.454	96.1916	10.2423	TPM	0.003	0.096
+Gasterosteus aculeatus	ERR770624	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.7798	219.914	130.33	8.2914	TPM	0.004	0.06
+Gasterosteus aculeatus	ERR770625	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	208.765	124.72	11.5948	TPM	0	0.085
+Gasterosteus aculeatus	ERR770626	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.5517	183.172	100.902	6.0785	TPM	0.008	0.057
+Gasterosteus aculeatus	ERR770627	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	2.8253	185.12	105.086	8.1624	TPM	0.015	0.072
+Gasterosteus aculeatus	ERR770628	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.4349	244.686	120.715	11.8185	TPM	0.002	0.089
+Gasterosteus aculeatus	ERR770629	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.4007	214.589	133.987	9.8093	TPM	0.002	0.068
+Gasterosteus aculeatus	ERR770630	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.1722	149.301	58.6148	10.1208	TPM	0.001	0.147
+Gasterosteus aculeatus	ERR770631	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.2581	143.065	65.0518	12.0077	TPM	0.002	0.156
+Gasterosteus aculeatus	ERR770632	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.4484	215.244	129.507	6.1482	TPM	0.002	0.045
+Gasterosteus aculeatus	ERR770633	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	228.762	130.684	10.2693	TPM	0	0.073
+Gasterosteus aculeatus	ERR770634	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.3816	107.242	74.4794	10.3708	TPM	0.004	0.122
+Gasterosteus aculeatus	ERR770635	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	118.426	70.9515	12.2015	TPM	0	0.147
+Gasterosteus aculeatus	ERR770636	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.3029	72.8261	64.8512	6.0806	TPM	0.004	0.086
+Gasterosteus aculeatus	ERR770637	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.2635	68.5908	68.0586	6.3228	TPM	0.004	0.085
+Gasterosteus aculeatus	ERR770638	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.7128	167.477	115.237	9.3742	TPM	0.004	0.075
+Gasterosteus aculeatus	ERR770639	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.9352	167.052	114.036	10.075	TPM	0.006	0.081
+Gasterosteus aculeatus	ERR770640	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	88.3516	56.8829	4.9608	TPM	0	0.08
+Gasterosteus aculeatus	ERR770641	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	76.3143	54.7872	4.1929	TPM	0	0.071
+Gasterosteus aculeatus	ERR770642	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.4779	149.264	98.0337	6.2713	TPM	0.003	0.06
+Gasterosteus aculeatus	ERR770643	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0	140.8	99.269	7.1466	TPM	0	0.067
+Gasterosteus aculeatus	ERR770644	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.6339	128.922	77.5042	8.2773	TPM	0.005	0.096
+Gasterosteus aculeatus	ERR770645	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	126.243	75.365	8.1647	TPM	0	0.098
+Gasterosteus aculeatus	ERR770646	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.4939	190.716	104.076	9.3832	TPM	0.003	0.083
+Gasterosteus aculeatus	ERR770647	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.4342	196.553	115.023	9.143	TPM	0.002	0.074
+Gasterosteus aculeatus	ERR770648	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.1641	175.548	91.5648	5.9449	TPM	0.001	0.061
+Gasterosteus aculeatus	ERR770649	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	175.017	94.5719	8.6809	TPM	0	0.084
+Gasterosteus aculeatus	ERR770650	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.7571	207.522	131.395	7.4142	TPM	0.004	0.053
+Gasterosteus aculeatus	ERR770651	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.6784	206.543	132.407	7.2793	TPM	0.008	0.052
+Gasterosteus aculeatus	ERR770652	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.2029	143.57	95.9308	10.135	TPM	0.001	0.096
+Gasterosteus aculeatus	ERR770653	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	137.521	95.1782	11.9351	TPM	0	0.111
+Gasterosteus aculeatus	ERR770654	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.113	137.101	84.3503	14.8405	TPM	0.008	0.15
+Gasterosteus aculeatus	ERR770655	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.6983	148.172	92.648	10.6918	TPM	0.011	0.103
+Gasterosteus aculeatus	ERR770656	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	2.2466	130.588	59.942	7.6529	TPM	0.017	0.113
+Gasterosteus aculeatus	ERR770657	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	1.2318	109.586	62.3862	8.8463	TPM	0.011	0.124
+Gasterosteus aculeatus	ERR770658	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	228.217	194.957	8.8525	TPM	0	0.043
+Gasterosteus aculeatus	ERR770659	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	235.208	190.411	11.075	TPM	0	0.055
+Gasterosteus aculeatus	ERR770660	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.4303	253.609	129.728	10.008	TPM	0.002	0.072
+Gasterosteus aculeatus	ERR770661	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.296	261.35	125.871	11.1591	TPM	0.001	0.081
+Gasterosteus aculeatus	ERR770662	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0	34.4232	15.2336	0.8628	TPM	0	0.054
+Gasterosteus aculeatus	ERR770664	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5896	167.406	116.629	10.7785	TPM	0.004	0.085
+Gasterosteus aculeatus	ERR770665	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.2049	161.33	114.717	8.2261	TPM	0.001	0.067
+Gasterosteus aculeatus	ERR770666	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	2.1325	169.32	93.1014	6.4394	TPM	0.012	0.065
+Gasterosteus aculeatus	ERR770667	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	2.6443	156.521	87.5542	9.1398	TPM	0.017	0.095
+Gasterosteus aculeatus	ERR770668	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.9026	118.277	58.8645	5.3838	TPM	0.008	0.084
+Gasterosteus aculeatus	ERR770669	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.1346	118.292	57.3436	6.3273	TPM	0.001	0.099
+Gasterosteus aculeatus	ERR770670	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.3111	176.311	124.375	8.5292	TPM	0.007	0.064
+Gasterosteus aculeatus	ERR770671	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.9666	183.609	126.801	5.6797	TPM	0.005	0.043
+Gasterosteus aculeatus	ERR770672	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.7145	101.936	66.6515	7.6971	TPM	0.007	0.104
+Gasterosteus aculeatus	ERR770673	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.5945	112.698	67.7342	8.5397	TPM	0.005	0.112
+Gasterosteus aculeatus	ERR770674	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.5033	101.751	74.8646	5.3395	TPM	0.005	0.067
+Gasterosteus aculeatus	ERR770675	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.5918	124.662	69.9379	6.9553	TPM	0.005	0.09
+Gasterosteus aculeatus	ERR770676	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.7603	137.011	71.8571	6.8669	TPM	0.006	0.087
+Gasterosteus aculeatus	ERR770677	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	1.1327	139.809	75.1481	5.3615	TPM	0.008	0.067
+Gasterosteus aculeatus	ERR770678	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.576	143.23	98.6792	9.8716	TPM	0.004	0.091
+Gasterosteus aculeatus	ERR770679	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.4885	153.274	103.511	5.5012	TPM	0.003	0.05
+Gasterosteus aculeatus	ERR770680	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.6861	129.154	99.3115	7.6793	TPM	0.005	0.072
+Gasterosteus aculeatus	ERR770681	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.3566	133.561	101.424	7.3346	TPM	0.003	0.067
+Gasterosteus aculeatus	ERR770682	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	107.888	83.6873	6.5281	TPM	0	0.072
+Gasterosteus aculeatus	ERR770683	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5306	112.901	86.4699	5.6289	TPM	0.005	0.061
+Gasterosteus aculeatus	ERR770684	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.7235	154.178	91.1661	8.4141	TPM	0.005	0.084
+Gasterosteus aculeatus	ERR770685	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.5624	151.799	85.0418	8.2619	TPM	0.004	0.089
+Gasterosteus aculeatus	ERR770686	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.1929	190.218	80.9244	5.9523	TPM	0.001	0.069
+Gasterosteus aculeatus	ERR770687	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.273	200.347	83.9539	7.6187	TPM	0.001	0.083
+Gasterosteus aculeatus	ERR770688	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.2018	187.504	113.347	9.3856	TPM	0.001	0.076
+Gasterosteus aculeatus	ERR770689	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0	170.492	115.495	7.531	TPM	0	0.061
+Gasterosteus aculeatus	ERR770690	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.1882	148.092	97.3519	8.4784	TPM	0.001	0.08
+Gasterosteus aculeatus	ERR770691	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.7717	157.57	95.8685	7.6836	TPM	0.005	0.074
+Gasterosteus aculeatus	ERR770692	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.3962	174.936	87.0948	7.2754	TPM	0.002	0.077
+Gasterosteus aculeatus	ERR770693	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.9157	156.872	85.9029	11.6576	TPM	0.006	0.119
+Gasterosteus aculeatus	ERR770694	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.1998	130.344	70.8036	9.8837	TPM	0.002	0.122
+Gasterosteus aculeatus	ERR770695	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	120.507	71.9821	8.2504	TPM	0	0.103
+Gasterosteus aculeatus	ERR770696	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.4461	189.876	180.303	8.6292	TPM	0.002	0.046
+Gasterosteus aculeatus	ERR770697	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	199.651	180.887	10.5867	TPM	0	0.055
+Gasterosteus aculeatus	ERR770698	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	222.983	132.7	8.863	TPM	0	0.063
+Gasterosteus aculeatus	ERR770699	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.8514	226.548	130.926	9.3105	TPM	0.004	0.066
+Gasterosteus aculeatus	ERR770700	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	263.878	129.552	15.5796	TPM	0	0.107
+Gasterosteus aculeatus	ERR770701	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	280.958	129.2	14.4348	TPM	0	0.1
+Gasterosteus aculeatus	ERR770702	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.3613	134.982	96.5025	3.273	TPM	0.003	0.033
+Gasterosteus aculeatus	ERR770703	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.2642	134.503	111.67	5.0449	TPM	0.002	0.043
+Gasterosteus aculeatus	ERR770704	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.3592	122.953	73.2681	8.3536	TPM	0.003	0.102
+Gasterosteus aculeatus	ERR770705	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	116.02	76.1274	8.9358	TPM	0	0.105
+Gasterosteus aculeatus	ERR770706	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.3005	186.268	88.4297	9.4158	TPM	0.002	0.096
+Gasterosteus aculeatus	ERR770707	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.3595	191.689	83.4585	8.802	TPM	0.002	0.095
+Gasterosteus aculeatus	ERR770708	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.9132	143.828	87.0856	4.5612	TPM	0.006	0.05
+Gasterosteus aculeatus	ERR770709	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.1345	156.028	88.8624	6.322	TPM	0.001	0.066
+Gasterosteus aculeatus	ERR770710	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.6593	174.942	105.197	11.0683	TPM	0.004	0.095
+Gasterosteus aculeatus	ERR770711	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.3875	156.317	109.785	15.5609	TPM	0.002	0.124
+Gasterosteus aculeatus	ERR770712	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5173	151.639	92.8065	6.9234	TPM	0.003	0.069
+Gasterosteus aculeatus	ERR770713	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5703	150.339	84.9815	5.8649	TPM	0.004	0.065
+Gasterosteus aculeatus	ERR770714	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.5665	193.635	113.855	6.8418	TPM	0.003	0.057
+Gasterosteus aculeatus	ERR770715	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.415	170.787	125.492	9.347	TPM	0.002	0.069
+Gasterosteus aculeatus	ERR770716	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.566	219.532	115.284	6.0977	TPM	0.003	0.05
+Gasterosteus aculeatus	ERR770717	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.337	219.005	115.809	5.446	TPM	0.002	0.045
+Gasterosteus aculeatus	ERR770718	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.2964	67.5265	62.5368	4.2089	TPM	0.004	0.063
+Gasterosteus aculeatus	ERR770719	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.2124	69.9739	58.221	3.6405	TPM	0.003	0.059
+Gasterosteus aculeatus	ERR770720	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.4731	113.383	80.8234	8.7264	TPM	0.004	0.097
+Gasterosteus aculeatus	ERR770721	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.5181	122.089	78.305	6.4948	TPM	0.004	0.077
+Gasterosteus aculeatus	ERR770722	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0.3974	199.606	100.523	7.2978	TPM	0.002	0.068
+Gasterosteus aculeatus	ERR770723	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, female)	0	198.203	106.014	5.427	TPM	0	0.049
+Gasterosteus aculeatus	ERR770724	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.5384	153.279	85.816	9.5104	TPM	0.01	0.1
+Gasterosteus aculeatus	ERR770725	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.6759	158.663	78.8283	10.5911	TPM	0.004	0.118
+Gasterosteus aculeatus	ERR770726	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.2082	121.757	93.6649	11.6205	TPM	0.002	0.11
+Gasterosteus aculeatus	ERR770727	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.4349	137.518	97.7652	8.0927	TPM	0.003	0.076
+Gasterosteus aculeatus	ERR770728	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	0.6361	139.299	76.2275	11.4806	TPM	0.005	0.131
+Gasterosteus aculeatus	ERR770729	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	2.8436	133.177	72.0914	8.9876	TPM	0.021	0.111
+Gasterosteus aculeatus	ERR770730	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.4332	187.579	133.081	5.5206	TPM	0.008	0.04
+Gasterosteus aculeatus	ERR770731	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, male)	1.5206	180.782	142.841	6.6185	TPM	0.008	0.044
+Gasterosteus aculeatus	ERR770732	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.9323	156.922	116.058	4.8142	TPM	0.006	0.04
+Gasterosteus aculeatus	ERR770733	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.3643	169.228	123.231	6.6606	TPM	0.002	0.051
+Gasterosteus aculeatus	ERR770734	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	1.2629	140.393	102.279	7.3383	TPM	0.009	0.067
+Gasterosteus aculeatus	ERR770736	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	261.496	120.388	11.5171	TPM	0	0.087
+Gasterosteus aculeatus	ERR770737	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	247.672	134.651	11.2668	TPM	0	0.077
+Gasterosteus aculeatus	ERR770738	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.4904	119.49	55.5094	5.1229	TPM	0.004	0.084
+Gasterosteus aculeatus	ERR770739	PRJEB8677	kidney	Head kidney tissue (Gasterosteus aculeatus, female)	0.3341	113.469	56.5401	5.0714	TPM	0.003	0.082
+Gasterosteus aculeatus	ERR770740	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.1894	110.428	69.8836	8.5316	TPM	0.002	0.109
+Gasterosteus aculeatus	ERR770741	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.3127	105.642	70.6379	9.0342	TPM	0.003	0.113
+Gasterosteus aculeatus	ERR770742	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0	194.21	92.4474	10.1971	TPM	0	0.099
+Gasterosteus aculeatus	ERR770743	PRJEB8677	spleen	Spleen tissue (Gasterosteus aculeatus, male)	0.2803	188.883	93.6358	7.2745	TPM	0.001	0.072
+Gasterosteus aculeatus	SRR13155212	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.2184	170.376	106.282	9.3023	TPM	0.001	0.08
+Gasterosteus aculeatus	SRR13155213	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0842	151.486	84.7544	9.191	TPM	0.001	0.098
+Gasterosteus aculeatus	SRR13155214	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.1134	269.325	195.402	11.5175	TPM	0	0.056
+Gasterosteus aculeatus	SRR13155215	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	380.187	310.069	9.5174	TPM	0	0.03
+Gasterosteus aculeatus	SRR13155216	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	474.765	223.688	13.7913	TPM	0	0.058
+Gasterosteus aculeatus	SRR13155217	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	175.243	100.187	9.8012	TPM	0	0.089
+Gasterosteus aculeatus	SRR13155218	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	290.858	188.462	10.8738	TPM	0	0.055
+Gasterosteus aculeatus	SRR13155219	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0865	173.39	94.1157	9.1533	TPM	0	0.089
+Gasterosteus aculeatus	SRR13155220	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0557	286.822	190.133	12.9013	TPM	0	0.064
+Gasterosteus aculeatus	SRR13155221	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	148.421	77.6677	7.9739	TPM	0	0.093
+Gasterosteus aculeatus	SRR13155222	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	272.741	188.122	10.2365	TPM	0	0.052
+Gasterosteus aculeatus	SRR13155223	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	134.135	66.2656	7.6307	TPM	0	0.103
+Gasterosteus aculeatus	SRR13155224	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	313.265	196.763	13.2619	TPM	0	0.063
+Gasterosteus aculeatus	SRR13155225	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	308.631	190.953	10.7573	TPM	0	0.053
+Gasterosteus aculeatus	SRR13155226	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	319.372	201.607	6.781	TPM	0	0.033
+Gasterosteus aculeatus	SRR13155227	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	322.15	197.249	13.6668	TPM	0	0.065
+Gasterosteus aculeatus	SRR13155228	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	153.5	79.4001	6.3161	TPM	0	0.074
+Gasterosteus aculeatus	SRR13155229	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	298.68	200.96	11.7287	TPM	0	0.055
+Gasterosteus aculeatus	SRR13155230	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	424.355	295.177	10.3716	TPM	0	0.034
+Gasterosteus aculeatus	SRR13155231	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	576.837	223.845	20.0235	TPM	0	0.082
+Gasterosteus aculeatus	SRR13155232	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	144.953	68.2637	6.5454	TPM	0	0.087
+Gasterosteus aculeatus	SRR13155233	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	304.141	191.261	11.779	TPM	0	0.058
+Gasterosteus aculeatus	SRR13155234	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0.0541	346.455	261.428	7.1746	TPM	0	0.027
+Gasterosteus aculeatus	SRR13155235	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	357.162	220.442	9.3521	TPM	0	0.041
+Gasterosteus aculeatus	SRR13155236	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0.0733	445.861	193.575	19.3214	TPM	0	0.091
+Gasterosteus aculeatus	SRR13155237	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	172.24	90.8222	6.9666	TPM	0	0.071
+Gasterosteus aculeatus	SRR13155238	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.087	319.65	189.448	13.1994	TPM	0	0.065
+Gasterosteus aculeatus	SRR13155239	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	360.724	271.256	9.421	TPM	0	0.034
+Gasterosteus aculeatus	SRR13155240	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	444.041	194.407	18.4597	TPM	0	0.087
+Gasterosteus aculeatus	SRR13155241	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	171.278	85.5838	7.2125	TPM	0	0.078
+Gasterosteus aculeatus	SRR13155242	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.061	313.952	194.66	11.175	TPM	0	0.054
+Gasterosteus aculeatus	SRR13155243	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	191.888	106.909	7.9636	TPM	0	0.069
+Gasterosteus aculeatus	SRR13155244	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.163	300.59	203.576	13.9667	TPM	0.001	0.064
+Gasterosteus aculeatus	SRR13155245	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	155.642	88.27	10.2375	TPM	0	0.104
+Gasterosteus aculeatus	SRR13155246	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0632	280.591	189.526	11.3803	TPM	0	0.057
+Gasterosteus aculeatus	SRR13155247	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0.3578	416.768	287.06	11.8557	TPM	0.001	0.04
+Gasterosteus aculeatus	SRR13155249	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0.1017	329.374	208.784	13.7151	TPM	0	0.062
+Gasterosteus aculeatus	SRR13155250	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0872	142.384	77.5634	7.8163	TPM	0.001	0.092
+Gasterosteus aculeatus	SRR13155251	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	302.411	218.815	12.8967	TPM	0	0.056
+Gasterosteus aculeatus	SRR13155252	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.063	136.337	86.4091	7.7762	TPM	0	0.083
+Gasterosteus aculeatus	SRR13155253	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	342.652	245.783	12.675	TPM	0	0.049
+Gasterosteus aculeatus	SRR13155254	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	148.459	79.8045	9.1503	TPM	0	0.103
+Gasterosteus aculeatus	SRR13155255	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.1272	283.579	193.961	11.212	TPM	0	0.055
+Gasterosteus aculeatus	SRR13155256	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	349.574	255.827	8.1955	TPM	0	0.031
+Gasterosteus aculeatus	SRR13155257	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	545.416	290.579	14.6989	TPM	0	0.048
+Gasterosteus aculeatus	SRR13155258	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.1217	128.876	77.2638	6.4347	TPM	0.001	0.077
+Gasterosteus aculeatus	SRR13155259	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	387.073	236.898	8.3362	TPM	0	0.034
+Gasterosteus aculeatus	SRR13155260	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	289.811	196.012	12.7152	TPM	0	0.061
+Gasterosteus aculeatus	SRR13155261	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	125.404	61.6801	6.686	TPM	0	0.098
+Gasterosteus aculeatus	SRR13155262	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	300.61	185.418	12.517	TPM	0	0.063
+Gasterosteus aculeatus	SRR13155263	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0.0592	417.055	264.305	11.1291	TPM	0	0.04
+Gasterosteus aculeatus	SRR13155264	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	526.331	248.848	17.5896	TPM	0	0.066
+Gasterosteus aculeatus	SRR13155265	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	149.41	80.6797	6.7709	TPM	0	0.077
+Gasterosteus aculeatus	SRR13155266	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.1285	318.426	207.292	11.4185	TPM	0	0.052
+Gasterosteus aculeatus	SRR13155267	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0	378.15	281.961	10.3541	TPM	0	0.035
+Gasterosteus aculeatus	SRR13155268	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	557.92	244.496	16.4209	TPM	0	0.063
+Gasterosteus aculeatus	SRR13155269	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0373	142.298	87.1994	7.5985	TPM	0	0.08
+Gasterosteus aculeatus	SRR13155270	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0.0715	531.245	179.44	21.8965	TPM	0	0.109
+Gasterosteus aculeatus	SRR13155271	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0607	347.413	245.969	10.7381	TPM	0	0.042
+Gasterosteus aculeatus	SRR13155272	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	151.613	82.6278	8.0954	TPM	0	0.089
+Gasterosteus aculeatus	SRR13155273	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	321.242	259.598	13.9669	TPM	0	0.051
+Gasterosteus aculeatus	SRR13155274	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0934	168.474	103.419	8.6001	TPM	0.001	0.077
+Gasterosteus aculeatus	SRR13155275	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	280.029	194.778	12.5115	TPM	0	0.06
+Gasterosteus aculeatus	SRR13155276	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0843	173.262	99.3409	9.6595	TPM	0	0.089
+Gasterosteus aculeatus	SRR13155278	PRJNA681136	fin	Pectoral fins (Gasterosteus aculeatus, 35 dpf, not determined)	0.0711	461.732	347.724	12.5733	TPM	0	0.035
+Gasterosteus aculeatus	SRR13155279	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	513.65	207.36	17.5903	TPM	0	0.078
+Gasterosteus aculeatus	SRR13155280	PRJNA681136	spine	Pelvic spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0558	296.766	193.777	11.7729	TPM	0	0.057
+Gasterosteus aculeatus	SRR13155281	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0	143.708	81.2421	7.9339	TPM	0	0.089
+Gasterosteus aculeatus	SRR13155282	PRJNA681136	heart	Heart (Gasterosteus aculeatus, 35 dpf, not determined)	0	511.135	194.897	19.5179	TPM	0	0.091
+Gasterosteus aculeatus	SRR13155283	PRJNA681136	spine	Dorsal spines (Gasterosteus aculeatus, 35 dpf, not determined)	0.0356	154.509	77.8931	10.0549	TPM	0	0.114
+Oryzias latipes	DRR034592	PRJDB3903	ovary	ovary (Oryzias latipes)	8.7882	18.803	8.2328	1.9421	TPM	0.319	0.191
+Oryzias latipes	DRR034593	PRJDB3903	ovary	ovary (Oryzias latipes)	10.4924	17.3934	12.9695	2.3052	TPM	0.376	0.151
+Oryzias latipes	DRR034594	PRJDB3903	testis	testis (Oryzias latipes)	21.157	155.222	88.0659	26.9862	TPM	0.12	0.235
+Oryzias latipes	DRR034595	PRJDB3903	testis	testis (Oryzias latipes)	35.7614	188.484	111.126	69.5102	TPM	0.159	0.385
+Oryzias latipes	DRR034596	PRJDB3903	liver	liver (Oryzias latipes)	0.2906	3.5682	11.0035	0.7236	TPM	0.075	0.062
+Oryzias latipes	DRR034597	PRJDB3903	liver	liver (Oryzias latipes)	0.1993	3.2798	11.1595	0.5955	TPM	0.057	0.051
+Oryzias latipes	DRR034598	PRJDB3903	brain	brain (Oryzias latipes)	84.4741	34.312	43.5353	19.9272	TPM	0.711	0.314
+Oryzias latipes	DRR034599	PRJDB3903	brain	brain (Oryzias latipes)	78.9642	36.6892	67.2522	19.4451	TPM	0.683	0.224
+Oryzias latipes	DRR034600	PRJDB3903	eye	eye (Oryzias latipes)	27.4234	29.9692	38.892	9.0654	TPM	0.478	0.189
+Oryzias latipes	DRR034601	PRJDB3903	eye	eye (Oryzias latipes)	26.5404	27.987	55.4721	8.9059	TPM	0.487	0.138
+Oryzias latipes	DRR034602	PRJDB3903	intestine	hind intestine (Oryzias latipes)	5.3049	37.4294	147.162	4.9819	TPM	0.124	0.033
+Oryzias latipes	DRR034603	PRJDB3903	intestine	hind intestine (Oryzias latipes)	4.4189	27.4595	118.352	3.9561	TPM	0.139	0.032
+Oryzias latipes	DRR346817	PRJDB13014	brain	naive_brain1_biological replicate1 (Oryzias latipes, male)	96.7448	41.3368	57.0381	28.1393	TPM	0.701	0.33
+Oryzias latipes	DRR346818	PRJDB13014	brain	naive_brain1_biological replicate2 (Oryzias latipes, male)	94.0753	40.5992	52.3484	27.359	TPM	0.699	0.343
+Oryzias latipes	DRR346819	PRJDB13014	brain	post_naive_brain1_biological replicate1 (Oryzias latipes, male)	91.1422	46.7375	79.1325	31.2552	TPM	0.661	0.283
+Oryzias latipes	DRR346820	PRJDB13014	brain	post_naive_brain1_biological replicate2 (Oryzias latipes, male)	84.8608	44.474	60.2439	28.8251	TPM	0.656	0.324
+Oryzias latipes	DRR353564	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	77.2096	41.8654	70.3846	28.6806	TPM	0.648	0.29
+Oryzias latipes	DRR353565	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	78.2096	43.087	64.235	29.3602	TPM	0.645	0.314
+Oryzias latipes	DRR353566	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	74.043	44.928	75.0424	29.3592	TPM	0.622	0.281
+Oryzias latipes	DRR353567	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	83.675	41.2289	76.6255	29.5335	TPM	0.67	0.278
+Oryzias latipes	DRR353568	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	84.9899	38.691	77.6522	30.6466	TPM	0.687	0.283
+Oryzias latipes	DRR353569	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	75.728	38.0287	56.1411	28.8689	TPM	0.666	0.34
+Oryzias latipes	DRR353570	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	76.196	40.7536	60.8648	26.3265	TPM	0.652	0.302
+Oryzias latipes	DRR353571	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	76.0901	43.1933	67.6359	28.6576	TPM	0.638	0.298
+Oryzias latipes	DRR353572	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	84.0297	44.3408	60.6629	26.6443	TPM	0.655	0.305
+Oryzias latipes	DRR353573	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	85.4249	43.7937	61.2151	28.2535	TPM	0.661	0.316
+Oryzias latipes	DRR353574	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	79.112	48.6018	62.1126	24.8427	TPM	0.619	0.286
+Oryzias latipes	DRR353575	PRJDB13129	brain	whole brain with pituitary (Oryzias latipes, male)	74.6618	54.1299	87.5443	27.2746	TPM	0.58	0.238
+Oryzias latipes	ERR4029217	PRJEB37848	heart	heart (Oryzias latipes, female)	0.2553	4.1548	13.0964	0.1768	TPM	0.058	0.013
+Oryzias latipes	ERR4029218	PRJEB37848	liver	liver (Oryzias latipes, female)	0.1623	4.8347	15.8877	0.191	TPM	0.032	0.012
+Oryzias latipes	ERR4029219	PRJEB37848	liver	liver (Oryzias latipes, female)	0.2123	3.4715	10.8148	0.2998	TPM	0.058	0.027
+Oryzias latipes	ERR4029221	PRJEB37848	brain	brain (Oryzias latipes, male)	99.239	36.7389	57.06	35.6106	TPM	0.73	0.384
+Oryzias latipes	ERR4029222	PRJEB37848	eye	eye (Oryzias latipes, male)	25.3297	26.9311	36.8832	9.1557	TPM	0.485	0.199
+Oryzias latipes	ERR4029223	PRJEB37848	intestine	gut (Oryzias latipes, male)	0.6486	11.6441	14.4532	0.9543	TPM	0.053	0.062
+Oryzias latipes	ERR4029224	PRJEB37848	gill	gill (Oryzias latipes, male)	4.9528	146.161	93.5699	30.355	TPM	0.033	0.245
+Oryzias latipes	ERR4029225	PRJEB37848	liver	liver (Oryzias latipes, male)	0.2443	4.7551	8.7657	1.0065	TPM	0.049	0.103
+Oryzias latipes	ERR4029226	PRJEB37848	liver	liver (Oryzias latipes, male)	0.4609	7.7432	13.9779	1.1075	TPM	0.056	0.073
+Oryzias latipes	ERR4029227	PRJEB37848	muscle	muscle (Oryzias latipes, male)	0.9661	13.6163	16.2881	1.4687	TPM	0.066	0.083
+Oryzias latipes	ERR4029228	PRJEB37848	skin	skin (Oryzias latipes, male)	1.532	53.5549	39.4527	4.6757	TPM	0.028	0.106
+Oryzias latipes	SRR1501454	PRJNA253904	pituitary	pituitary, gonadotrope,  (Oryzias latipes, 8 to 10 months, female)	80.6308	86.0903	164.721	2.5551	TPM	0.484	0.015
+Oryzias latipes	SRR1501503	PRJNA253904	pituitary	pituitary, gonadotrope,  (Oryzias latipes, 8 to 10 months, female)	84.8196	127.957	175.179	1.8938	TPM	0.399	0.011
+Oryzias latipes	SRR1524271	PRJNA255889	brain	Brain (Oryzias latipes, 11 months, female)	86.2174	32.9363	56.125	32.1745	TPM	0.724	0.364
+Oryzias latipes	SRR1524272	PRJNA255889	gill	Gills (Oryzias latipes, 11 months, female)	3.4114	110.116	82.6378	10.2015	TPM	0.03	0.11
+Oryzias latipes	SRR1524273	PRJNA255889	heart	Heart (Oryzias latipes, 11 months, male and female)	4.3753	52.1253	44.8647	7.1832	TPM	0.077	0.138
+Oryzias latipes	SRR1524274	PRJNA255889	muscle	Muscle (Oryzias latipes, 11 months, female)	0.5189	10.8246	9.3375	0.7209	TPM	0.046	0.072
+Oryzias latipes	SRR1524275	PRJNA255889	liver	Liver (Oryzias latipes, 11 months, female)	0.2699	10.7333	24.1687	1.3556	TPM	0.025	0.053
+Oryzias latipes	SRR1524276	PRJNA255889	kidney	Kidney (Oryzias latipes, 11 months, female)	4.004	32.0497	46.8749	4.5143	TPM	0.111	0.088
+Oryzias latipes	SRR1524277	PRJNA255889	bone	Bones (Oryzias latipes, 11 months, male and female)	29.8416	58.1601	57.2454	6.3007	TPM	0.339	0.099
+Oryzias latipes	SRR1524278	PRJNA255889	intestine	Intestine (Oryzias latipes, 11 months, female)	1.9364	29.3165	41.1157	3.9029	TPM	0.062	0.087
+Oryzias latipes	SRR1524280	PRJNA255889	ovary	Ovary (Oryzias latipes, 2 months, female)	15.3056	6.4934	5.6615	2.2873	TPM	0.702	0.288
+Oryzias latipes	SRR1524281	PRJNA255889	testis	Testis (Oryzias latipes, 2 months, male)	28.4403	151.373	105.079	59.7416	TPM	0.158	0.362
+Oryzias latipes	SRR15604834	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	30.8496	97.3052	113.118	10.498	TPM	0.241	0.085
+Oryzias latipes	SRR15604835	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	33.4935	93.3242	107.713	9.8066	TPM	0.264	0.083
+Oryzias latipes	SRR15604836	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	40.2967	104.531	130.533	9.0262	TPM	0.278	0.065
+Oryzias latipes	SRR15604837	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	33.6005	87.7403	107.079	11.6135	TPM	0.277	0.098
+Oryzias latipes	SRR15604838	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	20.1835	58.9649	75.4452	4.8398	TPM	0.255	0.06
+Oryzias latipes	SRR15604839	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	43.1604	147.819	144.883	12.3348	TPM	0.226	0.078
+Oryzias latipes	SRR15604844	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	58.0525	158.754	161.666	14.4812	TPM	0.268	0.082
+Oryzias latipes	SRR15604845	PRJNA757563	bone	Vertebral bone (Oryzias latipes, 6 month, male)	44.1764	133.638	133.758	15.7319	TPM	0.248	0.105
+Oryzias latipes	SRR18497358	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	10.8619	18.5456	18.9384	3.8463	TPM	0.369	0.169
+Oryzias latipes	SRR18497359	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	10.6481	20.9348	21.6258	5.5369	TPM	0.337	0.204
+Oryzias latipes	SRR18497360	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	8.0053	20.4219	20.8633	3.1003	TPM	0.282	0.129
+Oryzias latipes	SRR18497361	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	26.9604	52.471	34.1274	18.2712	TPM	0.339	0.349
+Oryzias latipes	SRR18497362	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	27.8809	60.6039	54.4041	20.4211	TPM	0.315	0.273
+Oryzias latipes	SRR18497363	PRJNA820467	ovary	ovary (Oryzias latipes, 4 months, female)	26.0215	55.0423	50.5807	22.7232	TPM	0.321	0.31
+Oryzias latipes	SRR21839305	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.0656	44.3799	29.3759	0.8921	TPM	0.084	0.029
+Oryzias latipes	SRR21839306	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	9.2156	58.5516	26.4196	2.6181	TPM	0.136	0.09
+Oryzias latipes	SRR21839307	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	1.0065	40.9071	33.319	1.0154	TPM	0.024	0.03
+Oryzias latipes	SRR21839308	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.2279	56.9847	49.4843	4.8103	TPM	0.069	0.089
+Oryzias latipes	SRR21839309	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.6703	46.1828	34.1071	1.5705	TPM	0.092	0.044
+Oryzias latipes	SRR21839310	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.3976	31.2906	35.8935	1.5552	TPM	0.098	0.042
+Oryzias latipes	SRR21839311	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.7474	35.0665	38.8109	1.2081	TPM	0.119	0.03
+Oryzias latipes	SRR21839312	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.2867	24.1476	16.1115	0.5245	TPM	0.12	0.032
+Oryzias latipes	SRR21839313	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.0731	35.1384	25.0851	0.6782	TPM	0.08	0.026
+Oryzias latipes	SRR21839314	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	8.0196	33.6844	31.7052	2.3597	TPM	0.192	0.069
+Oryzias latipes	SRR21839315	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.3843	46.8696	28.1255	3.0047	TPM	0.086	0.097
+Oryzias latipes	SRR21839316	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.2332	40.2619	20.3958	2.0146	TPM	0.074	0.09
+Oryzias latipes	SRR21839317	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.2515	35.2631	21.8709	0.8085	TPM	0.06	0.036
+Oryzias latipes	SRR21839318	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.3003	24.163	13.6834	0.6253	TPM	0.12	0.044
+Oryzias latipes	SRR21839319	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.0526	31.1033	18.1589	0.2318	TPM	0.089	0.013
+Oryzias latipes	SRR21839320	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.0571	41.1441	33.5284	1.6141	TPM	0.048	0.046
+Oryzias latipes	SRR21839321	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	7.0799	40.7281	36.963	1.2944	TPM	0.148	0.034
+Oryzias latipes	SRR21839322	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	10.3214	38.8747	39.1234	0.4005	TPM	0.21	0.01
+Oryzias latipes	SRR21839323	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.5582	28.618	18.0447	0.6319	TPM	0.082	0.034
+Oryzias latipes	SRR21839324	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.4001	33.1558	25.4734	0.1569	TPM	0.068	0.006
+Oryzias latipes	SRR21839325	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	5.394	23.4046	14.6989	0	TPM	0.187	0
+Oryzias latipes	SRR21839326	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	8.209	46.1363	38.7438	0.342	TPM	0.151	0.009
+Oryzias latipes	SRR21839327	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.8009	42.2071	33.4883	3.305	TPM	0.102	0.09
+Oryzias latipes	SRR21839328	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.9652	28.5476	25.3709	2.5489	TPM	0.094	0.091
+Oryzias latipes	SRR21839329	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	5.3124	52.6009	53.6577	3.0013	TPM	0.092	0.053
+Oryzias latipes	SRR21839330	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.9128	41.357	37.0436	1.7513	TPM	0.086	0.045
+Oryzias latipes	SRR21839331	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	5.3837	44.5565	52.5545	2.3469	TPM	0.108	0.043
+Oryzias latipes	SRR21839332	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	8.1312	53.212	45.6804	0.8861	TPM	0.133	0.019
+Oryzias latipes	SRR21839333	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	4.8553	41.4209	28.2365	2.1919	TPM	0.105	0.072
+Oryzias latipes	SRR21839334	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	3.9567	46.3494	24.3507	0.9702	TPM	0.079	0.038
+Oryzias latipes	SRR21839335	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	8.2674	41.8719	40.0577	3.2435	TPM	0.165	0.075
+Oryzias latipes	SRR21839336	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	6.765	50.5152	37.7071	2.3223	TPM	0.118	0.058
+Oryzias latipes	SRR21839337	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.9456	42.2116	25.3883	2.0734	TPM	0.065	0.076
+Oryzias latipes	SRR21839338	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	5.1322	32.1604	30.5475	4.0814	TPM	0.138	0.118
+Oryzias latipes	SRR21839339	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	2.0072	31.9409	20.2979	1.1143	TPM	0.059	0.052
+Oryzias latipes	SRR21839340	PRJNA888120	heart	heart, whole heart,  (Oryzias latipes)	6.7804	48.6863	42.4066	1.5676	TPM	0.122	0.036
+Oryzias latipes	SRR28000246	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	21.1615	30.8762	23.0152	2.7055	TPM	0.407	0.105
+Oryzias latipes	SRR28000247	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	20.05	20.9336	8.2231	3.5142	TPM	0.489	0.299
+Oryzias latipes	SRR28000248	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	19.9732	24.6651	22.1008	2.9819	TPM	0.447	0.119
+Oryzias latipes	SRR28000249	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	21.7371	42.0502	39.2593	2.3911	TPM	0.341	0.057
+Oryzias latipes	SRR28000250	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	24.6858	22.2482	19.6789	3.4058	TPM	0.526	0.148
+Oryzias latipes	SRR28000251	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	20.2106	37.8527	36.4917	2.3398	TPM	0.348	0.06
+Oryzias latipes	SRR28000252	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	19.4069	30.9466	21.599	2.6411	TPM	0.385	0.109
+Oryzias latipes	SRR28000253	PRJNA1077641	ovary	Ovary (Oryzias latipes, 6mpf, female)	29.8941	39.9052	30.1135	3.2132	TPM	0.428	0.096
+Oryzias latipes	SRR35940319	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	19.7868	159.343	69.5214	51.5773	TPM	0.11	0.426
+Oryzias latipes	SRR35940320	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	21.371	145.095	72.7421	49.9753	TPM	0.128	0.407
+Oryzias latipes	SRR35940321	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	16.1981	139.729	65.0949	56.2209	TPM	0.104	0.463
+Oryzias latipes	SRR35940322	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	18.3719	143.556	56.1043	46.1935	TPM	0.113	0.452
+Oryzias latipes	SRR35940323	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	17.0142	133.535	67.8369	57.0228	TPM	0.113	0.457
+Oryzias latipes	SRR35940324	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	22.1918	129.671	77.1429	61.7806	TPM	0.146	0.445
+Oryzias latipes	SRR35940325	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	18.1267	129.23	58.9384	46.4884	TPM	0.123	0.441
+Oryzias latipes	SRR35940326	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	21.7097	135.378	68.7729	46.0266	TPM	0.138	0.401
+Oryzias latipes	SRR35940327	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	17.1752	152.01	71.303	63.3206	TPM	0.102	0.47
+Oryzias latipes	SRR35940328	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	20.9655	158.107	72.1311	55.9443	TPM	0.117	0.437
+Oryzias latipes	SRR35940329	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	23.71	129.435	63.338	60.1214	TPM	0.155	0.487
+Oryzias latipes	SRR35940330	PRJNA1356313	ovary	ovary (Oryzias latipes, female)	15.9169	125.987	63.3026	45.2007	TPM	0.112	0.417
+Takifugu rubripes	SRR1005688	PRJNA222262	liver	liver (Takifugu rubripes)	0.0904	13.4343	26.3832	1.7479	TPM	0.007	0.062
+Takifugu rubripes	SRR1009169	PRJNA222262	gill	gills (Takifugu rubripes)	2.5234	240.536	170.171	7.5485	TPM	0.01	0.042
+Takifugu rubripes	SRR1009170	PRJNA222262	testis	testis (Takifugu rubripes)	0.0291	47.9153	20.259	5.5448	TPM	0.001	0.215
+Takifugu rubripes	SRR1022672	PRJNA224763	gill	gill (Takifugu rubripes)	0.8527	80.0928	54.9993	1.6494	TPM	0.011	0.029
+Takifugu rubripes	SRR5059294	PRJNA355189	testis	testis (Takifugu rubripes, 3 years old, male)	0.1201	8.1784	3.0161	3.8151	TPM	0.014	0.558
+Takifugu rubripes	SRR5059347	PRJNA355207	ovary	ovary (Takifugu rubripes, 3 years old, female)	0.4163	79.8755	34.3494	5.3575	TPM	0.005	0.135
+Takifugu rubripes	SRR5096610	PRJNA356919	muscle	adult, fast muscle (Takifugu rubripes, 18months)	0.0463	48.7776	19.9437	5.9187	TPM	0.001	0.229
+Takifugu rubripes	SRR5096717	PRJNA356921	muscle	adult, slow muscle (Takifugu rubripes, 18months)	0.4598	88.2704	33.3812	8.0315	TPM	0.005	0.194
+Takifugu rubripes	SRR5625907	PRJNA388177	kidney	Juvenility, kidney (Takifugu rubripes, 6 months)	0.9684	96.6752	53.0885	1.9113	TPM	0.01	0.035
+Takifugu rubripes	SRR5816364	PRJNA393736	testis	testis (Takifugu rubripes, 90 days after hatching, male)	3.9997	193.213	95.8801	19.6921	TPM	0.02	0.17
+Takifugu rubripes	SRR5816365	PRJNA393736	ovary	ovary (Takifugu rubripes, 90 days after hatching, female)	1.2009	112.112	52.9133	10.0394	TPM	0.011	0.159
+Takifugu rubripes	SRR5816366	PRJNA393736	testis	testis (Takifugu rubripes, 60days after hatching, male)	1.3065	227.471	156.755	17.4046	TPM	0.006	0.1
+Takifugu rubripes	SRR5816367	PRJNA393736	ovary	ovary (Takifugu rubripes, 60 days after hatching, female)	3.6329	304.089	256.704	37.9724	TPM	0.012	0.129
+Takifugu rubripes	SRR6675807	PRJNA433084	kidney	Juvenility, kidney (Takifugu rubripes, 6 month)	1.704	100.774	55.7149	4.2835	TPM	0.017	0.071
+Takifugu rubripes	SRR6925377	PRJNA448349	kidney	kidney (Takifugu rubripes, 6 month, male)	3.1303	102.64	77.6567	5.4905	TPM	0.03	0.066
+Takifugu rubripes	SRR6925404	PRJNA448350	kidney	kidney (Takifugu rubripes, 6 month, female)	2.7908	113.498	87.1818	5.2092	TPM	0.024	0.056
+Takifugu rubripes	SRR6925406	PRJNA448351	kidney	kidney (Takifugu rubripes, 6 month, male)	1.8114	33.3156	36.6376	1.4412	TPM	0.052	0.038
+Takifugu rubripes	SRR6925454	PRJNA448353	liver	liver (Takifugu rubripes, 6 month, female)	2.1362	38.0639	38.4483	2.3212	TPM	0.053	0.057
+Takifugu rubripes	SRR6925526	PRJNA448357	spleen	spleen (Takifugu rubripes, 6 month, male)	13.1258	118.013	106.01	2.9376	TPM	0.1	0.027
+Takifugu rubripes	SRR6925615	PRJNA448360	spleen	spleen (Takifugu rubripes, 6 month, female)	8.1293	123.38	98.4704	4.0084	TPM	0.062	0.039
+Takifugu rubripes	SRR7056066	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.4929	21.274	20.753	1.7647	TPM	0.023	0.078
+Takifugu rubripes	SRR7056068	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.1811	18.7219	20.7512	1.2175	TPM	0.01	0.055
+Takifugu rubripes	SRR7056069	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.2847	18.7546	19.5491	1.6588	TPM	0.015	0.078
+Takifugu rubripes	SRR7056072	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.5976	46.6308	48.2326	2.4577	TPM	0.013	0.048
+Takifugu rubripes	SRR7056073	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.8752	21.247	22.848	1.3845	TPM	0.04	0.057
+Takifugu rubripes	SRR7056074	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.615	21.1429	16.9492	1.4656	TPM	0.028	0.08
+Takifugu rubripes	SRR7056075	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.5279	22.8403	20.0117	0.9801	TPM	0.023	0.047
+Takifugu rubripes	SRR7056076	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.4502	18.6792	14.4821	1.0725	TPM	0.024	0.069
+Takifugu rubripes	SRR7056077	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.8576	36.3369	34.881	2.1428	TPM	0.023	0.058
+Takifugu rubripes	SRR7056078	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.6107	32.3171	32.1581	2.1936	TPM	0.019	0.064
+Takifugu rubripes	SRR7056079	PRJNA451080	liver	liver (Takifugu rubripes, 1 year old, not collected)	1.0567	28.9794	24.8786	1.3641	TPM	0.035	0.052
+Takifugu rubripes	SRR7091194	PRJNA450729	liver	liver (Takifugu rubripes, 1 year old, not collected)	0.6016	70.4672	60.1393	3.3247	TPM	0.008	0.052
+Takifugu rubripes	SRR8526131	PRJNA520807	brain	brain (Takifugu rubripes, 40days after hatching, male)	30.2084	265.424	161.334	71.8649	TPM	0.102	0.308
+Takifugu rubripes	SRR8526132	PRJNA520807	brain	brain (Takifugu rubripes, 40days after hatching, female)	30.5	285.992	197.375	81.9215	TPM	0.096	0.293
+Takifugu rubripes	SRR8526133	PRJNA520807	brain	brain (Takifugu rubripes, 30days after hatching, male)	30.0694	263.761	167.751	70.8436	TPM	0.102	0.297
+Takifugu rubripes	SRR8526134	PRJNA520807	brain	brain (Takifugu rubripes, 30days after hatching, female)	33.0888	264.47	162.112	66.2551	TPM	0.111	0.29
+Anguilla anguilla	SRR1532757	PRJNA256923	brain	brain	211	313.1	160.8	149.2	reads per kb	0.403	0.481
+Anguilla anguilla	SRR1532758	PRJNA256923	gills	gills	122.4	411.2	399.4	48.2	reads per kb	0.229	0.108
+Anguilla anguilla	SRR1532759	PRJNA256923	heart	heart	350.6	400.3	143	88.6	reads per kb	0.467	0.383
+Anguilla anguilla	SRR1532760	PRJNA256923	muscle	muscle	63.5	46.7	39.6	25.6	reads per kb	0.576	0.393
+Anguilla anguilla	SRR1532761	PRJNA256923	liver	liver	21.2	186.1	163.9	7	reads per kb	0.102	0.041
+Anguilla anguilla	SRR1532762	PRJNA256923	kidney	kidney	27.5	302.2	282.1	141.4	reads per kb	0.083	0.334
+Anguilla anguilla	SRR1532764	PRJNA256923	intestine	intestine	94.1	360.6	522.9	40.4	reads per kb	0.207	0.072
+Anguilla anguilla	SRR1532765	PRJNA256923	testis	testis	174.9	586.4	348.9	168.6	reads per kb	0.23	0.326
+Anguilla anguilla	SRR1532756	PRJNA256923	ovary	ovary	229	297.5	62.2	23.3	reads per kb	0.435	0.273
