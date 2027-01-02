@@ -9,4 +9,7 @@ authors:
     given-names: "Ahmed"
     orcid: "https://orcid.org/0000-0002-1175-5017"
     affiliation: "College of Medicine and Health Sciences, Abdullah Al-Salem University, Kuwait"
+  - family-names: "Gagaa"
+    given-names: "Marwan H."
+    affiliation: "School of Molecular Biosciences, Washington State University, Pullman, WA, USA"
 keywords: [flotillin, reggie, zebrafish, gene duplication, optic nerve regeneration]
